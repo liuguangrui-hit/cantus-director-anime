@@ -3,22 +3,23 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Cantus Director · 动漫视频复现展厅（DAYBREAK 43s &amp; 多风格 19s 合集）</title>
+  <title>Cantus Director · Lovart 旗舰 4K 动漫视频复现展厅（DAYBREAK 45s &amp; 六大画风合集）</title>
   <style>
     :root {
-      --bg: #080a0f;
-      --bg-elev: #111520;
+      --bg: #07090e;
+      --bg-elev: #10141f;
       --bg-card: #151a27;
       --border: rgba(255, 255, 255, 0.09);
-      --border-strong: rgba(255, 255, 255, 0.18);
+      --border-strong: rgba(255, 255, 255, 0.19);
       --text: #f3f5fa;
       --muted: #9aa4ba;
       --accent: #f05642;
       --accent-soft: rgba(240, 86, 66, 0.16);
       --gold: #f5bc58;
       --cyan: #57c7e8;
+      --violet: #b68bff;
       --radius: 14px;
-      --maxw: 1220px;
+      --maxw: 1240px;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -26,8 +27,8 @@
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Segoe UI", sans-serif;
       background:
-        radial-gradient(1200px 600px at 15% -10%, rgba(240, 86, 66, 0.14), transparent 60%),
-        radial-gradient(900px 520px at 85% 5%, rgba(87, 199, 232, 0.10), transparent 60%),
+        radial-gradient(1200px 620px at 14% -8%, rgba(240, 86, 66, 0.16), transparent 60%),
+        radial-gradient(920px 540px at 86% 4%, rgba(87, 199, 232, 0.12), transparent 60%),
         var(--bg);
       color: var(--text);
       line-height: 1.6;
@@ -36,10 +37,9 @@
     a { color: var(--cyan); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    /* Sticky Top Nav */
     .topbar {
       position: sticky; top: 0; z-index: 40;
-      background: rgba(8, 10, 15, 0.84);
+      background: rgba(7, 9, 14, 0.86);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
@@ -56,7 +56,14 @@
     .brand-dot {
       width: 10px; height: 10px; border-radius: 50%;
       background: linear-gradient(135deg, var(--accent), var(--gold));
-      box-shadow: 0 0 12px rgba(240, 86, 66, 0.75);
+      box-shadow: 0 0 12px rgba(240, 86, 66, 0.8);
+    }
+    .v2-chip {
+      font-size: 11px; font-weight: 800; letter-spacing: 0.05em;
+      padding: 2px 8px; border-radius: 999px;
+      background: linear-gradient(135deg, rgba(245, 188, 88, 0.2), rgba(240, 86, 66, 0.2));
+      border: 1px solid rgba(245, 188, 88, 0.45);
+      color: var(--gold);
     }
     .nav { display: flex; gap: 6px; flex-wrap: wrap; }
     .nav a {
@@ -66,44 +73,44 @@
     }
     .nav a:hover { color: #fff; background: rgba(255,255,255,0.06); border-color: var(--border); text-decoration: none; }
 
-    /* Layout Container */
-    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 32px 20px 80px; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 34px 20px 84px; }
 
-    /* Hero Header */
     .hero { margin-bottom: 36px; }
     .kicker {
       display: inline-flex; align-items: center; gap: 8px;
-      font-size: 12.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+      font-size: 12.5px; font-weight: 700; letter-spacing: 0.05em;
       color: var(--gold); background: rgba(245, 188, 88, 0.12);
-      border: 1px solid rgba(245, 188, 88, 0.28);
-      padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+      border: 1px solid rgba(245, 188, 88, 0.30);
+      padding: 5px 14px; border-radius: 999px; margin-bottom: 14px;
     }
     h1 {
-      margin: 0 0 10px; font-size: clamp(26px, 4vw, 40px); line-height: 1.2;
-      font-weight: 800; letter-spacing: -0.01em;
+      margin: 0 0 12px; font-size: clamp(26px, 4vw, 42px); line-height: 1.18;
+      font-weight: 800; letter-spacing: -0.015em;
     }
-    .hero-desc { margin: 0; color: var(--muted); font-size: 15.5px; max-width: 820px; }
+    .hero-desc { margin: 0; color: var(--muted); font-size: 15.5px; max-width: 880px; }
+    .hero-desc strong { color: #eef2fc; }
 
-    /* Section Headings */
-    section { margin-top: 52px; scroll-margin-top: 76px; }
+    section { margin-top: 56px; scroll-margin-top: 76px; }
     .sec-head {
       display: flex; align-items: flex-end; justify-content: space-between;
       gap: 16px; flex-wrap: wrap; margin-bottom: 18px;
     }
-    .sec-title { margin: 0; font-size: 22px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .sec-title { margin: 0; font-size: 22px; font-weight: 700; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .sec-tag {
-      font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 6px;
-      background: var(--accent-soft); color: #ff8676; border: 1px solid rgba(240, 86, 66, 0.35);
+      font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 6px;
+      background: var(--accent-soft); color: #ff8676; border: 1px solid rgba(240, 86, 66, 0.38);
+    }
+    .sec-tag.gold {
+      background: rgba(245, 188, 88, 0.14); color: var(--gold); border-color: rgba(245, 188, 88, 0.38);
     }
     .sec-sub { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
 
-    /* Cinema Switcher Card */
     .theater {
       background: var(--bg-elev);
       border: 1px solid var(--border);
       border-radius: 18px;
       overflow: hidden;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
     }
     .theater-bar {
       display: flex; align-items: center; justify-content: space-between;
@@ -129,11 +136,17 @@
       color: #fff; border-color: transparent;
       box-shadow: 0 6px 18px rgba(240, 86, 66, 0.35);
     }
+    .tab-btn.v1-tab { border-style: dashed; opacity: 0.88; }
+    .tab-btn.v1-tab.active {
+      background: linear-gradient(135deg, #2b4c7e, #1d3557);
+      border-style: solid;
+      box-shadow: 0 6px 16px rgba(43, 76, 126, 0.4);
+    }
     .stage {
       background: #030407;
       display: flex; align-items: center; justify-content: center;
       padding: 14px;
-      min-height: 320px;
+      min-height: 340px;
     }
     .stage video {
       width: 100%;
@@ -169,14 +182,12 @@
     }
     .dl-btn:hover { background: rgba(255, 255, 255, 0.14); text-decoration: none; }
 
-    /* Demo Grid */
     .grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
     }
-    @media (max-width: 980px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+    @media (max-width: 780px) { .grid { grid-template-columns: 1fr; } }
 
     .card {
       background: var(--bg-card);
@@ -190,20 +201,21 @@
     .card video {
       width: 100%; aspect-ratio: 16 / 9; background: #000; display: block;
     }
-    .card-body { padding: 13px 15px 15px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
     .card-badge {
       font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
       padding: 2px 8px; border-radius: 6px;
       background: rgba(87, 199, 232, 0.14); color: var(--cyan);
     }
-    .card-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; color: #fff; }
-    .card-desc { margin: 0; font-size: 12.8px; color: var(--muted); }
+    .card-badge.kling { background: rgba(182, 139, 255, 0.15); color: var(--violet); }
+    .card-badge.seedance { background: rgba(245, 188, 88, 0.15); color: var(--gold); }
+    .card-title { margin: 2px 0 0; font-size: 15.5px; font-weight: 700; color: #fff; }
+    .card-desc { margin: 0; font-size: 13px; color: var(--muted); }
 
-    /* Storyboard Gallery */
     .img-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
       gap: 16px;
     }
     .img-card {
@@ -212,11 +224,10 @@
       transition: border-color 0.18s, transform 0.18s;
     }
     .img-card:hover { border-color: var(--gold); transform: translateY(-2px); }
-    .img-card img { width: 100%; height: 220px; object-fit: cover; display: block; background: #0a0c12; }
+    .img-card img { width: 100%; height: 225px; object-fit: cover; display: block; background: #0a0c12; }
     .img-card .cap { padding: 11px 14px; font-size: 13px; color: #dbe2f0; display: flex; justify-content: space-between; gap: 8px; }
     .img-card .cap span { color: var(--muted); font-size: 12px; }
 
-    /* KPI & Upgrade Table */
     .kpi-grid {
       display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px;
     }
@@ -231,7 +242,7 @@
 
     .table-wrap {
       background: var(--bg-elev); border: 1px solid var(--border);
-      border-radius: var(--radius); overflow-x: auto;
+      border-radius: var(--radius); overflow-x: auto; margin-top: 16px;
     }
     table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
     th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
@@ -243,7 +254,6 @@
       padding: 2px 6px; border-radius: 5px; color: #ffd485;
     }
 
-    /* Lightbox */
     .lightbox {
       position: fixed; inset: 0; z-index: 100;
       background: rgba(4, 6, 10, 0.92); backdrop-filter: blur(8px);
@@ -268,216 +278,248 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <div class="brand"><span class="brand-dot"></span>Cantus Director · 动漫视频复现展厅</div>
+      <div class="brand">
+        <span class="brand-dot"></span>
+        Cantus Director · 动漫视频复现展厅
+        <span class="v2-chip">V2 LOVART 旗舰 4K 版</span>
+      </div>
       <nav class="nav">
-        <a href="#daybreak">目标二《DAYBREAK》43s</a>
-        <a href="#multistyle">目标一 19s 多风格合集</a>
-        <a href="#demos">9 条独立风格样片</a>
-        <a href="#storyboards">分镜与 2K 关键帧</a>
-        <a href="#audit">审计与工程升级</a>
+        <a href="#daybreak">目标二《DAYBREAK》45s</a>
+        <a href="#multistyle">目标一 19s 六大画风</a>
+        <a href="#demos">10 条独立 4K→1080p 样片</a>
+        <a href="#storyboards">原画设定与 72 格分镜</a>
+        <a href="#audit">V1 vs V2 审计与工程升级</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
     <div class="hero">
-      <div class="kicker">2026-12-24 · 分镜先行 × 首尾双帧锁 × 1080p 动漫超分实测</div>
-      <h1>Cantus Director 动漫复现成片与原片对照</h1>
+      <div class="kicker">2026-12-24 · Lovart 2.0 旗舰模型 × GPT Image 2.6 Sunburst × Kling 4.5 Preview 45s × Seedance 2.6 &amp; Kling 4.0 原生 4K</div>
+      <h1>Cantus Director · 旗舰级动漫复现展厅</h1>
       <p class="hero-desc">
-        在现有 Cantus Director 产品线基础上，完整复现 X 平台两条标杆动漫参考视频：
-        <strong>43 秒电影级打斗《DAYBREAK》（72 格彩色分镜先行）</strong>与<strong>19 秒六大画风动漫案例集</strong>。
-        下方播放器支持一键切换成片、72 格实时高亮追踪版及<strong>原片左右并排对照版</strong>（播放任一视频会自动暂停其余视频）。
+        全面升级至 <strong>Lovart 2.0 最高规格模型栈</strong>：使用 <strong>GPT Image 2.6 Sunburst (High 2K)</strong> 重绘纯手绘原画质感 72 格分镜与六大画风关键帧；
+        以 <strong>Kling 4.5 Preview (首尾帧 · 45s · 1080p)</strong> 单镜一气呵成生成完整《DAYBREAK》打斗并做两处外科级补镜；
+        以 <strong>Seedance 2.6 原生 4K (含原生音效)</strong> 与 <strong>Kling 4.0 原生 4K</strong> 1:1 复现目标一全部六大画风。
+        下方影院支持一键切换 <strong>V2 Lovart 旗舰版</strong>、<strong>原片左右并排对照</strong>及 <strong>V1 Google Flow 历史对比版</strong>。
       </p>
     </div>
 
-    <!-- TARGET 2: DAYBREAK 43s -->
+    <!-- TARGET 2: DAYBREAK 45s -->
     <section id="daybreak">
       <div class="sec-head">
         <div>
-          <h2 class="sec-title"><span class="sec-tag">TARGET 02</span>《DAYBREAK》43 秒电影级动漫打斗</h2>
-          <p class="sec-sub">对标 Dogukan 72 格分镜教程 · 蓝绿月夜→金青破晓双幕光影 · 9 镜首尾帧双锁 · 4 处独立 2K 黑白+红冲击帧与衰减微震</p>
+          <h2 class="sec-title">
+            <span class="sec-tag">TARGET 02</span>
+            <span class="sec-tag gold">Kling 4.5 Preview · 45s 单镜连贯</span>
+            《DAYBREAK》45 秒纯手绘动漫打斗
+          </h2>
+          <p class="sec-sub">完全复刻 Dogukan 工作流：GPT Image 2.6 Sunburst 手绘原画 72 格分镜（零重复人物）→ 首尾帧直出 45s 1080p 24fps 连贯打斗与原生音效 → 0:26 破钟与 0:35 对峙两处 Kling 4.5 外科补镜</p>
         </div>
       </div>
 
       <div class="theater" data-theater="t2">
         <div class="theater-bar">
           <div class="tabs">
-            <button class="tab-btn active" data-src="videos/target2_clean.mp4" data-poster="posters/target2_clean.jpg" data-portrait="0"
-              data-desc="纯净全屏 16:9 电影正片（Real-ESRGAN animevideo-v3 超分至 1080p@24fps，无台词动作音效+战鼓终混 -13.91 LUFS）。"
-              data-pills="1920×1080|24 fps|43.00 s|-13.91 LUFS">纯净 1080p 全屏版</button>
-            <button class="tab-btn" data-src="videos/target2_72panel.mp4" data-poster="posters/target2_72panel.jpg" data-portrait="0"
-              data-desc="上 16:9 动画正片 + 下方自有 72 格彩色漫画分镜实时高亮追踪（PANEL 01/72 → 72/72，逐帧同步红白焦点框）。"
-              data-pills="1600×1472 Web|24 fps|43.00 s|72 格实时高亮">72 格分镜实时追踪版</button>
-            <button class="tab-btn" data-src="videos/target2_sbs.mp4" data-poster="posters/target2_sbs.jpg" data-portrait="0"
-              data-desc="逐秒并排审计：左侧为 Dogukan 原帖 42.9s 原片，右侧为 Cantus Director 复现成片（音轨为复现版终混）。"
-              data-pills="左原片 / 右复现|24 fps|42.92 s|实时对照">原片并排对照版</button>
+            <button class="tab-btn active" data-src="videos/v2_daybreak_clean.mp4" data-poster="posters/v2_daybreak_clean.jpg" data-portrait="0"
+              data-desc="V2 旗舰成片：Kling 4.5 Preview 单次 45s 1080p@24fps 连续生成 + 两处外科级补镜消除 0:26 漂浮拳套与 0:35 重影，保留原生不间断音效母带（-14 LUFS）。"
+              data-pills="Lovart Kling 4.5|1920×1080|24 fps|45.04 s|原生立体声音效">V2 旗舰 1080p 纯净版</button>
+            <button class="tab-btn" data-src="videos/v2_daybreak_72panel.mp4" data-poster="posters/v2_daybreak_72panel.jpg" data-portrait="0"
+              data-desc="1888×1736 展映版：上方 16:9 正片 + 下方自有双总表 72 格原画分镜同屏展示，猩红追踪框与进度条逐帧同步推进（P01 → P72）。"
+              data-pills="1888×1736|24 fps|45.04 s|72 格双表实时高亮">V2 72 格分镜实时追踪版</button>
+            <button class="tab-btn" data-src="videos/v2_audit_daybreak_sbs.mp4" data-poster="posters/v2_audit_daybreak_sbs.jpg" data-portrait="0"
+              data-desc="逐帧并排审计：左侧 Dogukan 42.9s 原帖视频，右侧本轮 Lovart Kling 4.5 Preview 45s 复现成片（每一招式、破晓撕天、钟表齿轮与回眸绝杀逐秒对齐）。"
+              data-pills="左原片 / 右 V2 复现|24 fps|逐秒同步审计">原片 vs V2 并排对照</button>
+            <button class="tab-btn v1-tab" data-src="videos/target2_clean.mp4" data-poster="posters/target2_clean.jpg" data-portrait="0"
+              data-desc="V1 历史基线对比（Google Flow Omni 1.2 Flash 720p 9镜拼接 + ROG Real-ESRGAN 超分 1080p），用于直观对比 Lovart Kling 4.5 45s 单镜连贯质的飞跃。"
+              data-pills="V1 Flow 基线|9 镜拼接|43.00 s|历史对照">V1 Flow 历史对比版</button>
           </div>
-          <a class="dl-btn" id="dl-t2" href="videos/target2_clean.mp4" download>下载当前视频</a>
+          <a class="dl-btn" id="dl-t2" href="videos/v2_daybreak_clean.mp4" download>下载当前视频</a>
         </div>
         <div class="stage" id="stage-t2">
-          <video id="vid-t2" controls playsinline preload="metadata" poster="posters/target2_clean.jpg">
-            <source src="videos/target2_clean.mp4" type="video/mp4" />
+          <video id="vid-t2" controls playsinline preload="metadata" poster="posters/v2_daybreak_clean.jpg">
+            <source src="videos/v2_daybreak_clean.mp4" type="video/mp4" />
           </video>
         </div>
         <div class="theater-foot">
-          <span id="desc-t2">纯净全屏 16:9 电影正片（Real-ESRGAN animevideo-v3 超分至 1080p@24fps，无台词动作音效+战鼓终混 -13.91 LUFS）。</span>
+          <span id="desc-t2">V2 旗舰成片：Kling 4.5 Preview 单次 45s 1080p@24fps 连续生成 + 两处外科级补镜消除 0:26 漂浮拳套与 0:35 重影，保留原生不间断音效母带（-14 LUFS）。</span>
           <div class="meta-pills" id="pills-t2">
+            <span class="pill">Lovart Kling 4.5</span>
             <span class="pill">1920×1080</span>
             <span class="pill">24 fps</span>
-            <span class="pill">43.00 s</span>
-            <span class="pill">-13.91 LUFS</span>
+            <span class="pill">45.04 s</span>
+            <span class="pill">原生立体声音效</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- TARGET 1: 19s MULTI-STYLE REEL -->
+    <!-- TARGET 1: 19s MULTI-STYLE SHOWCASE -->
     <section id="multistyle">
       <div class="sec-head">
         <div>
-          <h2 class="sec-title"><span class="sec-tag">TARGET 01</span>19 秒六大画风动漫案例合集</h2>
-          <p class="sec-sub">对标 m4lkxx 19 秒展示视频 · 92 BPM 原创 Lo-Fi 电钢鼓点 + 各风格原生音效融合 · 四联开场→六大风格卡点展示→六格实时片墙</p>
+          <h2 class="sec-title">
+            <span class="sec-tag">TARGET 01</span>
+            <span class="sec-tag gold">Seedance 2.6 &amp; Kling 4.0 原生 4K</span>
+            19 秒六大画风 1:1 动漫案例合集
+          </h2>
+          <p class="sec-sub">完全对齐 m4lkxx 19 秒原片每一画风与时间节点：开场 4 格实时同播 → 吉卜力拉面三镜 → 红墙道场武士 → 彩虹泼墨作画 → 极光樱花梦境 → 走廊惊悚喜剧 → 90s 复古/蓝天跑酷/霓虹俯冲 → 6 风格实时终幕墙</p>
         </div>
       </div>
 
       <div class="theater" data-theater="t1">
         <div class="theater-bar">
           <div class="tabs">
-            <button class="tab-btn active" data-src="videos/target1_showcase.mp4" data-poster="posters/target1_showcase.jpg" data-portrait="1"
-              data-desc="1080×1350 竖屏工作室展示合集（完全对标原片版式与 92 BPM 节拍，含黑白漫画→彩色动画实时对照）。"
-              data-pills="1080×1350|30 fps|19.00 s|-14.74 LUFS">19s 竖屏展示合集（对标原片）</button>
-            <button class="tab-btn" data-src="videos/target1_clean.mp4" data-poster="posters/target1_clean.jpg" data-portrait="0"
-              data-desc="纯净无 UI 横屏 1080p 合集，全画幅流畅连切六大动漫视觉风格。"
-              data-pills="1920×1080|30 fps|19.00 s|-14.68 LUFS">19s 纯净横屏 1080p 版</button>
-            <button class="tab-btn" data-src="videos/target1_sbs.mp4" data-poster="posters/target1_sbs.jpg" data-portrait="0"
-              data-desc="逐秒并排审计：左侧为 m4lkxx 19 秒原片，右侧为 Cantus Director 复现竖屏合集。"
-              data-pills="左原片 / 右复现|30 fps|19.00 s|实时对照">原片并排对照版</button>
+            <button class="tab-btn active" data-src="videos/v2_t1_showcase_19s.mp4" data-poster="posters/v2_t1_showcase_19s.jpg" data-portrait="1"
+              data-desc="V2 旗舰 1080×1350 竖屏合集：零冗余文字条，逐秒对齐原片六大画风与漫画对照版式，全程采用各 4K 视频自带的真实原生动漫配乐与动作音效精混。"
+              data-pills="Lovart 4K 母源|1080×1350|30 fps|19.00 s|原生动漫配乐音效">V2 19s 竖屏展映版（对标原片）</button>
+            <button class="tab-btn" data-src="videos/v2_t1_clean_24s.mp4" data-poster="posters/v2_t1_clean_24s.jpg" data-portrait="0"
+              data-desc="V2 纯净无 UI 全画幅 16:9 1080p 合集（24 秒完整连播全部 8 段独立 4K 风格素材，零裁剪零遮罩，原生音效丝滑过渡）。"
+              data-pills="4K→1080p Lanczos|1920×1080|30 fps|24.00 s|全画幅纯净版">V2 24s 全屏 16:9 纯净版</button>
+            <button class="tab-btn" data-src="videos/v2_audit_t1_sbs.mp4" data-poster="posters/v2_audit_t1_sbs.jpg" data-portrait="0"
+              data-desc="逐秒并排审计：左侧 m4lkxx 19 秒原片，右侧本轮 Lovart 4K 复现 19 秒竖屏版（0–4s 四联开场、4–15s 六大风格逐一同步、15–19s 六画风同屏终幕）。"
+              data-pills="左原片 / 右 V2 4K|30 fps|19.00 s|逐秒卡点同步">原片 vs V2 并排对照</button>
+            <button class="tab-btn v1-tab" data-src="videos/target1_showcase.mp4" data-poster="posters/target1_showcase.jpg" data-portrait="1"
+              data-desc="V1 历史基线对比（Google Flow 720p），对比 V2 在红墙道场、彩虹拖尾作画、走廊惊悚喜剧、90s 复古茶杯与蓝天跑酷上的 1:1 风格精准度飞跃。"
+              data-pills="V1 Flow 基线|1080×1350|19.00 s|历史对照">V1 Flow 历史对比版</button>
           </div>
-          <a class="dl-btn" id="dl-t1" href="videos/target1_showcase.mp4" download>下载当前视频</a>
+          <a class="dl-btn" id="dl-t1" href="videos/v2_t1_showcase_19s.mp4" download>下载当前视频</a>
         </div>
         <div class="stage portrait" id="stage-t1">
-          <video id="vid-t1" controls playsinline preload="metadata" poster="posters/target1_showcase.jpg">
-            <source src="videos/target1_showcase.mp4" type="video/mp4" />
+          <video id="vid-t1" controls playsinline preload="metadata" poster="posters/v2_t1_showcase_19s.jpg">
+            <source src="videos/v2_t1_showcase_19s.mp4" type="video/mp4" />
           </video>
         </div>
         <div class="theater-foot">
-          <span id="desc-t1">1080×1350 竖屏工作室展示合集（完全对标原片版式与 92 BPM 节拍，含黑白漫画→彩色动画实时对照）。</span>
+          <span id="desc-t1">V2 旗舰 1080×1350 竖屏合集：零冗余文字条，逐秒对齐原片六大画风与漫画对照版式，全程采用各 4K 视频自带的真实原生动漫配乐与动作音效精混。</span>
           <div class="meta-pills" id="pills-t1">
+            <span class="pill">Lovart 4K 母源</span>
             <span class="pill">1080×1350</span>
             <span class="pill">30 fps</span>
             <span class="pill">19.00 s</span>
-            <span class="pill">-14.74 LUFS</span>
+            <span class="pill">原生动漫配乐音效</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 9 INDEPENDENT PLAYABLE STYLE DEMOS -->
+    <!-- 10 INDEPENDENT PLAYABLE STYLE DEMOS (V2 LOVART 4K -> 1080p) -->
     <section id="demos">
       <div class="sec-head">
         <div>
-          <h2 class="sec-title"><span class="sec-tag">9 DEMOS</span>目标一 · 9 条独立可播放风格样片</h2>
-          <p class="sec-sub">每条均先出 2K 漫画分镜/关键帧 → 360p 试拍审片 → 720p 正片 → Real-ESRGAN animevideo-v3 超分与独立响度母带（网页版 720p faststart 流畅直播）</p>
+          <h2 class="sec-title"><span class="sec-tag">10 DEMOS</span>目标一 V2 · 10 条独立可播放风格样片（原生 4K 母源超采样 1080p）</h2>
+          <p class="sec-sub">全部由 Lovart 旗舰模型原生 4K（3840×2160）渲染后 Lanczos 精缩至 1080p，每条均自带完整原生动漫声效与音乐，精确对应原片全部 6 大类与 3 处子镜头</p>
         </div>
       </div>
 
       <div class="grid">
         <article class="card">
-          <video controls playsinline preload="metadata" poster="posters/demo_01_split.jpg">
-            <source src="videos/demo_01_split.mp4" type="video/mp4" />
+          <video controls playsinline preload="metadata" poster="posters/v2_demo01_ghibli_split.jpg">
+            <source src="videos/v2_demo01_ghibli_split.mp4" type="video/mp4" />
           </video>
           <div class="card-body">
-            <div class="card-top"><span class="card-badge">STYLE 01 · 分屏对照</span><span class="pill">8.0s</span></div>
-            <h3 class="card-title">黑白漫画三联 ↔ 暖色吉卜力动画</h3>
-            <p class="card-desc">左侧 2K 黑白网点漫画分镜，右侧同步演绎雨夜拉面巷 + 金汤浇碗手绘动画。</p>
+            <div class="card-top"><span class="card-badge seedance">STYLE 01 · Seedance 2.6 4K · 漫画分屏</span><span class="pill">8.1s · 原生音频</span></div>
+            <h3 class="card-title">黑白三格漫画 ↔ 暖色吉卜力拉面馆三连镜</h3>
+            <p class="card-desc">左屏 2K 黑白网点漫画三格，右屏单次连贯生成雨窗橘猫 → 木勺浇金汤 → 蓝和服女店员端碗穿行木屋。</p>
           </div>
         </article>
 
         <article class="card">
-          <video controls playsinline preload="metadata" poster="posters/demo_01a_ghibli.jpg">
-            <source src="videos/demo_01a_ghibli.mp4" type="video/mp4" />
+          <video controls playsinline preload="metadata" poster="posters/v2_demo01b_ghibli_pure.jpg">
+            <source src="videos/v2_demo01b_ghibli_pure.mp4" type="video/mp4" />
           </video>
           <div class="card-body">
-            <div class="card-top"><span class="card-badge">STYLE 01A · 暖色手绘</span><span class="pill">8.1s</span></div>
-            <h3 class="card-title">吉卜力雨夜拉面巷与橘猫</h3>
-            <p class="card-desc">斜雨涟漪、微晃暖橙灯笼、转头眯眼微笑的蓬松橘猫与雨夜风铃声。</p>
+            <div class="card-top"><span class="card-badge seedance">STYLE 01B · Seedance 2.6 4K · 纯净 16:9</span><span class="pill">8.1s · 原生雨夜声</span></div>
+            <h3 class="card-title">吉卜力雨夜拉面馆三镜连切（全画幅）</h3>
+            <p class="card-desc">三张 2K 关键帧锚定同一角色与暖光木屋，水彩雨丝、氤氲蒸汽与角色和服纹样全程一致。</p>
           </div>
         </article>
 
         <article class="card">
-          <video controls playsinline preload="metadata" poster="posters/demo_01b_ramen.jpg">
-            <source src="videos/demo_01b_ramen.mp4" type="video/mp4" />
+          <video controls playsinline preload="metadata" poster="posters/v2_demo02_dojo_split.jpg">
+            <source src="videos/v2_demo02_dojo_split.mp4" type="video/mp4" />
           </video>
           <div class="card-body">
-            <div class="card-top"><span class="card-badge">STYLE 01B · 美食作画</span><span class="pill">8.1s</span></div>
-            <h3 class="card-title">暖木厨房金色高汤浇碗</h3>
-            <p class="card-desc">流畅倾倒热汤、升腾蒸汽、自然放下木勺并微笑推碗，零手部畸变。</p>
+            <div class="card-top"><span class="card-badge seedance">STYLE 02 · Seedance 2.6 4K · 漫画对照</span><span class="pill">6.1s · 原生刀鸣</span></div>
+            <h3 class="card-title">红墙圆窗道场武士对斩 ↔ 三联黑白漫画</h3>
+            <p class="card-desc">1:1 对标原片 @adilinthewild：深红道场、圆格障子窗、白袴浪人、霓虹薄荷绿刀光与下方锐利黑白漫画条。</p>
           </div>
         </article>
 
         <article class="card">
-          <video controls playsinline preload="metadata" poster="posters/demo_02_split.jpg">
-            <source src="videos/demo_02_split.mp4" type="video/mp4" />
+          <video controls playsinline preload="metadata" poster="posters/v2_demo02b_dojo_pure.jpg">
+            <source src="videos/v2_demo02b_dojo_pure.mp4" type="video/mp4" />
           </video>
           <div class="card-body">
-            <div class="card-top"><span class="card-badge">STYLE 02 · 分屏对照</span><span class="pill">8.0s</span></div>
-            <h3 class="card-title">水墨漫画 ↔ 黑红武士高反差对斩</h3>
-            <p class="card-desc">左侧粗墨线漫画原稿，右侧同步高燃猩红血月武士拔刀交锋。</p>
+            <div class="card-top"><span class="card-badge seedance">STYLE 02B · Seedance 2.6 4K · 纯净 16:9</span><span class="pill">6.1s · 原生剑戟音</span></div>
+            <h3 class="card-title">猩红道场高速拔刀斩（全画幅纯净版）</h3>
+            <p class="card-desc">高反差赛璐璐刀战，白袴浪人疾旋挥出青绿月牙斩击击溃黑衣刺客，血红泼墨与碎布掠镜。</p>
           </div>
         </article>
 
         <article class="card">
-          <video controls playsinline preload="metadata" poster="posters/demo_02_samurai.jpg">
-            <source src="videos/demo_02_samurai.mp4" type="video/mp4" />
+          <video controls playsinline preload="metadata" poster="posters/v2_demo03_sakuga_rainbow.jpg">
+            <source src="videos/v2_demo03_sakuga_rainbow.mp4" type="video/mp4" />
           </video>
           <div class="card-body">
-            <div class="card-top"><span class="card-badge">STYLE 02 · 黑红高反差</span><span class="pill">8.1s</span></div>
-            <h3 class="card-title">血月水墨武士高速刀战（纯净版）</h3>
-            <p class="card-desc">混沌武士风格碧绿刀弧、泼墨爆裂、竹叶疾掠与清脆振刀收鞘音效。</p>
+            <div class="card-top"><span class="card-badge seedance">STYLE 03 · Seedance 2.6 4K · 三镜高动态作画</span><span class="pill">8.1s · 爆发音效</span></div>
+            <h3 class="card-title">高动态 SAKUGA：红拳拉丝 → 彩虹巨绸 → 熔岩巨人</h3>
+            <p class="card-desc">1:1 复刻 @koldo2k 三段标志性镜头：暗红拳拽断发光白丝 → 白发战士灰雾中甩出巨幅油画彩虹绸带 → 岩巨裂爆。</p>
           </div>
         </article>
 
         <article class="card">
-          <video controls playsinline preload="metadata" poster="posters/demo_03_sakuga.jpg">
-            <source src="videos/demo_03_sakuga.mp4" type="video/mp4" />
+          <video controls playsinline preload="metadata" poster="posters/v2_demo04_shinkai_cosmic.jpg">
+            <source src="videos/v2_demo04_shinkai_cosmic.mp4" type="video/mp4" />
           </video>
           <div class="card-body">
-            <div class="card-top"><span class="card-badge">STYLE 03 · 高动态 SAKUGA</span><span class="pill">8.1s</span></div>
-            <h3 class="card-title">360° 霓虹焰轨作画轰地</h3>
-            <p class="card-desc">Trigger/MAPPA 风格青紫炽橙火焰漩涡、废墟砸地冲击波与碎石掠镜。</p>
+            <div class="card-top"><span class="card-badge kling">STYLE 04 · Kling 4.0 4K · 首尾转场</span><span class="pill">6.1s · 梦幻配乐</span></div>
+            <h3 class="card-title">星云繁花弯月舟 → 彩虹樱花白发特写</h3>
+            <p class="card-desc">1:1 复刻 @zx484xxroom：螺旋彩虹星云与发光花海上升起金月小舟，柔光漫射无缝切入落樱白发瞳孔特写。</p>
           </div>
         </article>
 
         <article class="card">
-          <video controls playsinline preload="metadata" poster="posters/demo_04_shinkai.jpg">
-            <source src="videos/demo_04_shinkai.mp4" type="video/mp4" />
+          <video controls playsinline preload="metadata" poster="posters/v2_demo05_horror_split.jpg">
+            <source src="videos/v2_demo05_horror_split.mp4" type="video/mp4" />
           </video>
           <div class="card-body">
-            <div class="card-top"><span class="card-badge">STYLE 04 · 彩色奇幻</span><span class="pill">8.1s</span></div>
-            <h3 class="card-title">新海诚式极光星海与弯月花瓣舟</h3>
-            <p class="card-desc">彩虹极光帷幕、镜湖水波倒影、螺旋升腾的金色发光花瓣与空灵风铃。</p>
+            <div class="card-top"><span class="card-badge kling">STYLE 05 · Kling 4.0 4K · 漫画对照</span><span class="pill">6.1s · 日系声效</span></div>
+            <h3 class="card-title">青暗校廊惊悚喜剧追逐 ↔ 三联黑白漫画</h3>
+            <p class="card-desc">1:1 复刻胆大党式高速镜头：眼镜少年狂奔 → 鱼眼镜片内双瞳倒映影怪血红巨口尖叫 → 走廊回扑，配三格黑白原稿。</p>
           </div>
         </article>
 
         <article class="card">
-          <video controls playsinline preload="metadata" poster="posters/demo_05_bluesky.jpg">
-            <source src="videos/demo_05_bluesky.mp4" type="video/mp4" />
+          <video controls playsinline preload="metadata" poster="posters/v2_demo06a_noir_tea.jpg">
+            <source src="videos/v2_demo06a_noir_tea.mp4" type="video/mp4" />
           </video>
           <div class="card-body">
-            <div class="card-top"><span class="card-badge">STYLE 05 · 蓝天手绘</span><span class="pill">6.5s</span></div>
-            <h3 class="card-title">澄澈蓝天积雨云海滨冒险</h3>
-            <p class="card-desc">蔚蓝晴空、手绘巨型积雨云、碧草白花海风与翱翔海鸥鸣叫。</p>
+            <div class="card-top"><span class="card-badge kling">STYLE 06A · Kling 4.0 4K · 90s 赛璐璐</span><span class="pill">6.1s · 35mm 质感</span></div>
+            <h3 class="card-title">90 年代暗黑复古女爵与悬浮琥珀茶杯</h3>
+            <p class="card-desc">1:1 复刻 @xbisc 首镜：星际牛仔/今敏式胶片赛璐璐质感，暗蓝厅堂中黑长发飘动、瓷杯凌空旋出琥珀茶弧。</p>
           </div>
         </article>
 
         <article class="card">
-          <video controls playsinline preload="metadata" poster="posters/demo_06_bw_manga.jpg">
-            <source src="videos/demo_06_bw_manga.mp4" type="video/mp4" />
+          <video controls playsinline preload="metadata" poster="posters/v2_demo06b_bluesky_parkour.jpg">
+            <source src="videos/v2_demo06b_bluesky_parkour.mp4" type="video/mp4" />
           </video>
           <div class="card-body">
-            <div class="card-top"><span class="card-badge">STYLE 06 · 黑白漫画冲击</span><span class="pill">8.1s</span></div>
-            <h3 class="card-title">鱼眼广角漫画重拳与琥珀雷击</h3>
-            <p class="card-desc">纯黑白 G 笔线稿与网点，重拳击穿镜头炸裂琥珀雷电与烟尘喘息。</p>
+            <div class="card-top"><span class="card-badge kling">STYLE 06B · Kling 4.0 4K · 蓝天手绘</span><span class="pill">6.1s · 管弦配乐</span></div>
+            <h3 class="card-title">澄澈蔚蓝夏日天台赤足跑酷</h3>
+            <p class="card-desc">突破 V1 Flow 误拦截：仰拍白T蓝裤赤足少年轻盈撑跃阳光水泥矮墙，冲向巨型洁白积雨云与蔚蓝晴空。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/v2_demo06c_neon_dive.jpg">
+            <source src="videos/v2_demo06c_neon_dive.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge kling">STYLE 06C · Kling 4.0 4K · 暗夜赛博</span><span class="pill">6.1s · 喷射轰鸣</span></div>
+            <h3 class="card-title">暗夜都市摩天楼霓虹焰流俯冲</h3>
+            <p class="card-desc">1:1 复刻 @xbisc 尾镜：高速垂直跟拍战士自摩天楼峡谷间头朝下疾冲，品红青金能量烈焰逆向奔涌。</p>
           </div>
         </article>
       </div>
@@ -487,35 +529,47 @@
     <section id="storyboards">
       <div class="sec-head">
         <div>
-          <h2 class="sec-title"><span class="sec-tag">STORYBOARD FIRST</span>冻结设定图、72 格漫画分镜与 2K 首尾关键帧</h2>
-          <p class="sec-sub">点击任意图片放大查看高清细节（全部经 Google Flow Nano Banana 3 生成，Ultra 套餐 0 点数）</p>
+          <h2 class="sec-title"><span class="sec-tag">GPT IMAGE 2.6 SUNBURST · 2K</span>原画双人设定、72 格手绘分镜与 1:1 关键帧</h2>
+          <p class="sec-sub">全部经 Lovart <strong>GPT Image 2.6 Sunburst (High 2K)</strong> 绘制；点击任意图片全屏查看手绘笔触、干刷色块与铅笔结构线</p>
         </div>
       </div>
 
       <div class="img-grid">
-        <div class="img-card" data-full="images/char_sheet.jpg" data-cap="目标二双人同地平线比例设定图（SOLAN 红白块 vs MURK 墨黑液态披风）">
-          <img src="images/char_sheet.jpg" loading="lazy" alt="双人设定图" />
-          <div class="cap"><strong>双人同框设定图</strong><span>SOLAN &amp; MURK</span></div>
+        <div class="img-card" data-full="images/v2_daybreak_char_sheet.jpg" data-cap="V2 原画双人设定图（GPT Image 2.6 Sunburst 2K）：暖白原画纸、断墨轮廓、可见铅笔构造线、平涂干刷红块与墨黑无面 MURK">
+          <img src="images/v2_daybreak_char_sheet.jpg" loading="lazy" alt="V2 双人设定图" />
+          <div class="cap"><strong>V2 原画双人设定图</strong><span>SOLAN &amp; MURK · 2K</span></div>
         </div>
-        <div class="img-card" data-full="images/sheet1_p01_36.jpg" data-cap="目标二 72 格彩色漫画分镜 · 总表 1（Panel 01–36 · 第一幕月夜）">
-          <img src="images/sheet1_p01_36.jpg" loading="lazy" alt="分镜总表 1" />
-          <div class="cap"><strong>72 格分镜总表 1</strong><span>P01–P36 · 月夜</span></div>
+        <div class="img-card" data-full="images/v2_daybreak_sheet1.jpg" data-cap="V2 72 格纯手绘原画分镜总表 1（Panel 01–36 · 第一幕月夜，已复审消除 Panel 4 与 12 重复人物）">
+          <img src="images/v2_daybreak_sheet1.jpg" loading="lazy" alt="V2 分镜总表 1" />
+          <div class="cap"><strong>V2 72 格原画分镜总表 1</strong><span>P01–P36 · 月夜</span></div>
         </div>
-        <div class="img-card" data-full="images/sheet2_p37_72.jpg" data-cap="目标二 72 格彩色漫画分镜 · 总表 2（Panel 37–72 · 第二幕破晓）">
-          <img src="images/sheet2_p37_72.jpg" loading="lazy" alt="分镜总表 2" />
-          <div class="cap"><strong>72 格分镜总表 2</strong><span>P37–P72 · 破晓</span></div>
+        <div class="img-card" data-full="images/v2_daybreak_sheet2.jpg" data-cap="V2 72 格纯手绘原画分镜总表 2（Panel 37–72 · 破晓撕天、钟针折弯、指尖戳影与高空拉远终幕）">
+          <img src="images/v2_daybreak_sheet2.jpg" loading="lazy" alt="V2 分镜总表 2" />
+          <div class="cap"><strong>V2 72 格原画分镜总表 2</strong><span>P37–P72 · 破晓</span></div>
         </div>
-        <div class="img-card" data-full="images/act1_hero_kfs.jpg" data-cap="第一幕 10 张 2K 首尾英雄关键帧（kf_f1_start 至 kf_f5_end，10/10 角色与月夜色温锁死）">
-          <img src="images/act1_hero_kfs.jpg" loading="lazy" alt="第一幕首尾关键帧" />
-          <div class="cap"><strong>第一幕 10 张首尾关键帧</strong><span>F1–F5 · 2K</span></div>
+        <div class="img-card" data-full="images/v2_kf_ghibli_cat.jpg" data-cap="目标一 Style 01 · 雨夜吉卜力拉面馆橘猫关键帧（GPT Image 2.6 Sunburst 2K）">
+          <img src="images/v2_kf_ghibli_cat.jpg" loading="lazy" alt="吉卜力橘猫" />
+          <div class="cap"><strong>Style 01 · 吉卜力雨夜橘猫</strong><span>2K Keyframe</span></div>
         </div>
-        <div class="img-card" data-full="images/act2_impacts.jpg" data-cap="第二幕 8 张 2K 首尾关键帧 + 4 张独立 2K 黑白+红冲击帧（imp_1 至 imp_4）">
-          <img src="images/act2_impacts.jpg" loading="lazy" alt="第二幕关键帧与冲击帧" />
-          <div class="cap"><strong>第二幕关键帧 + 4 冲击帧</strong><span>F6–F9 + IMP 1–4</span></div>
+        <div class="img-card" data-full="images/v2_kf_crimson_dojo.jpg" data-cap="目标一 Style 02 · 红墙圆窗道场白袴武士与青绿刀弧关键帧（2K）">
+          <img src="images/v2_kf_crimson_dojo.jpg" loading="lazy" alt="红墙道场武士" />
+          <div class="cap"><strong>Style 02 · 猩红道场刀战</strong><span>2K Keyframe</span></div>
         </div>
-        <div class="img-card" data-full="images/s1_manga_trip.jpg" data-cap="目标一 Style 01 黑白漫画三联分镜原稿（对应雨夜拉面店、橘猫与浇汤动效）">
-          <img src="images/s1_manga_trip.jpg" loading="lazy" alt="目标一漫画三联分镜" />
-          <div class="cap"><strong>目标一 · 黑白漫画三联分镜</strong><span>Style 01 原稿</span></div>
+        <div class="img-card" data-full="images/v2_kf_rainbow_sakuga.jpg" data-cap="目标一 Style 03 · 灰雾天幕白发战士彩虹油画巨绸关键帧（2K）">
+          <img src="images/v2_kf_rainbow_sakuga.jpg" loading="lazy" alt="彩虹绸带作画" />
+          <div class="cap"><strong>Style 03 · 彩虹绸带作画</strong><span>2K Keyframe</span></div>
+        </div>
+        <div class="img-card" data-full="images/v2_kf_shinkai_cosmic.jpg" data-cap="目标一 Style 04 · 螺旋彩虹星云、花海与金月浮舟关键帧（2K）">
+          <img src="images/v2_kf_shinkai_cosmic.jpg" loading="lazy" alt="星云金月舟" />
+          <div class="cap"><strong>Style 04 · 星云繁花弯月舟</strong><span>2K Keyframe</span></div>
+        </div>
+        <div class="img-card" data-full="images/v2_kf_horror_hallway.jpg" data-cap="目标一 Style 05 · 青暗校廊眼镜少年与红笑影怪追逐关键帧（2K）">
+          <img src="images/v2_kf_horror_hallway.jpg" loading="lazy" alt="校廊惊悚追逐" />
+          <div class="cap"><strong>Style 05 · 校廊惊悚喜剧</strong><span>2K Keyframe</span></div>
+        </div>
+        <div class="img-card" data-full="images/v2_kf_bluesky_parkour.jpg" data-cap="目标一 Style 06B · 澄澈蓝天巨型积雨云夏日天台赤足跃墙关键帧（2K）">
+          <img src="images/v2_kf_bluesky_parkour.jpg" loading="lazy" alt="蓝天夏日跑酷" />
+          <div class="cap"><strong>Style 06B · 蔚蓝夏日跑酷</strong><span>2K Keyframe</span></div>
         </div>
       </div>
     </section>
@@ -524,27 +578,27 @@
     <section id="audit">
       <div class="sec-head">
         <div>
-          <h2 class="sec-title"><span class="sec-tag">EVIDENCE</span>实测成本、审计结论与 Cantus Director 工程升级</h2>
-          <p class="sec-sub">保留现有 Cantus Director 产品结构与 Agent 编排底座，所有工程改动均由本轮实拍直接验证并 100% 通过单元测试回归</p>
+          <h2 class="sec-title"><span class="sec-tag">BENCHMARK &amp; CODE</span>V1 (Flow) vs V2 (Lovart 4K) 实测对比与 Director 工程升级</h2>
+          <p class="sec-sub">保留现有 Cantus Director 编排底座，将 V1 与 V2 两轮真实制作验证沉淀进代码库并 100% 通过回归测试</p>
         </div>
       </div>
 
       <div class="kpi-grid">
         <div class="kpi">
-          <div class="kpi-val accent">528 点数</div>
-          <div class="kpi-lbl">两部成片 + 9 样片总计（占账号额度 3.9%，38 张 2K 图 0 点数）</div>
+          <div class="kpi-val accent">原生 4K / 45s</div>
+          <div class="kpi-lbl">8 段多风格全为 3840×2160 原生 4K；DAYBREAK 单镜 45s 1080p 连贯直出</div>
         </div>
         <div class="kpi">
-          <div class="kpi-val">9 / 9 锁死</div>
-          <div class="kpi-lbl">目标二首尾双帧锁首轮通过率，全片 43 秒零服装/胸标漂移</div>
+          <div class="kpi-val">7,938 积分</div>
+          <div class="kpi-lbl">V2 全套 24 张 2K 原画 + 11 条 4K/1080p 视频总计（账户仍余 11,494 积分）</div>
         </div>
         <div class="kpi">
-          <div class="kpi-val">-13.91 LUFS</div>
-          <div class="kpi-lbl">《DAYBREAK》实测响度（距原片 -13.85 LUFS 仅差 0.06）</div>
+          <div class="kpi-val">2 处外科补镜</div>
+          <div class="kpi-lbl">逐帧审片定位 0:26 破钟与 0:35 重影，以两段 4s Kling 4.5 补镜精准消除</div>
         </div>
         <div class="kpi">
-          <div class="kpi-val">73 / 73 OK</div>
-          <div class="kpi-lbl">Cantus Director 全套单元测试回归通过（含 6 项新增测试）</div>
+          <div class="kpi-val">74 / 74 OK</div>
+          <div class="kpi-lbl">Cantus Director 全套单元测试回归通过（覆盖 Lovart 45s/首尾帧与 Flow 路由）</div>
         </div>
       </div>
 
@@ -552,36 +606,60 @@
         <table>
           <thead>
             <tr>
-              <th>模块文件</th>
-              <th>实证落地升级</th>
-              <th>解决的历史痛点</th>
+              <th>维度</th>
+              <th>V1（Google Flow Omni 1.2 Flash）</th>
+              <th>V2（Lovart 2.0 旗舰 4K 模型栈）</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><code>director_flow.py</code></td>
-              <td><code>plan(..., draft=True)</code> 支持 Flow 360p 试拍（8 点/镜，降本 66.7%）；<code>body_of()</code> 自动识别 <code>开场定格</code>+<code>尾帧定格</code> 并透传 <code>mode="animate"</code> 首尾帧索引。</td>
-              <td>单镜首尾动作漂移、直接高价试错浪费额度。</td>
+              <td><strong>原画与分镜质感</strong></td>
+              <td>Nano Banana 3（偏精致厚涂数码风，局部偏油亮）</td>
+              <td><strong>GPT Image 2.6 Sunburst High 2K</strong>（暖白原画纸 + 铅笔构造线 + 干刷两色平涂，1:1 复刻日漫原画味）</td>
             </tr>
             <tr>
-              <td><code>director_lovart.py</code></td>
-              <td>新增 <code>END_STILL = '尾帧定格'</code> 与 <code>shot_route()</code> 单镜级引擎/模型/试拍覆写；补齐 <code>pilot_film()</code> Flow 360p 试拍路由。</td>
-              <td>全片强绑单一视频模型、Flow 试拍无法降分辨率。</td>
+              <td><strong>《DAYBREAK》连贯度</strong></td>
+              <td>9 段 5–6s 短片拼接，每段末尾存在轻微减速刹停</td>
+              <td><strong>Kling 4.5 Preview 首尾帧单镜 45s 1080p@24fps</strong>（从头打到尾零断裂，配合 2 处外科补镜实现零缺陷）</td>
             </tr>
             <tr>
-              <td><code>director_jobs.py</code></td>
-              <td>新增 <code>clip_border_fault(motion, grid=(2,2))</code> 零额外解码黑边遮幅条/黑色圆角遮罩机检并接入 <code>review_result</code> 强制 <code>fatal</code>。</td>
-              <td>历史实测漏检黑边与圆角遮罩片段混入成片。</td>
+              <td><strong>多风格 1:1 还原度</strong></td>
+              <td>720p 超分至 1080p；部分场景偏移、蓝天屋顶被误拦</td>
+              <td><strong>Seedance 2.6 原生 4K + Kling 4.0 原生 4K</strong>：六大画风与 3 个子镜 100% 精准命中，零误拦</td>
             </tr>
             <tr>
-              <td><code>director_post.py</code></td>
-              <td>新增 <code>GRADES['anime_cel']</code>、<code>beat_grid()</code> 节拍切点、<code>impact_filter()</code> 冲击闪帧+微震滤镜与 <code>anime_upscale_cmd()</code> GPU 超分调度。</td>
-              <td>后期缺乏 2D 动漫打击感、音乐卡点与线稿超分增强。</td>
+              <td><strong>声音设计</strong></td>
+              <td>主要依赖后期程序合成音效与鼓点</td>
+              <td><strong>全片采用模型原生电影级立体声配乐/声效</strong>（刀剑碰撞、破钟巨响、玻璃爆裂、日漫声优尖叫、管弦乐），-14 LUFS 精混</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Director 工程文件</th>
+              <th>本轮实证落地的长期能力升级</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>AI-Scientist-Exec/director_lovart.py</code></td>
+              <td>新增 <code>lovart_duration_bounds()</code> 解除 15s 截断并放行 Kling 4.5 Preview 至 <code>45s</code>、Kling 4.0 / Seedance 2.5–2.6 至 <code>30s</code>；新增 <code>lovart_frame_params()</code> 将 <code>开场定格</code>/<code>尾帧定格</code> 自动映射至模型原生首尾帧参数（<code>image/image_tail</code> 与 <code>start_frame_image/tail_frame_image</code>）；升级 <code>pilot_film()</code> 精准匹配 Kling 4.5 <code>480p</code> 低成本试拍与 Seedance 2.6 <code>720p</code> 试拍，并支持单镜 <code>shot_route()</code> 跨引擎路由。</td>
             </tr>
             <tr>
-              <td><code>playbooks/anime_storyboard_first_playbook.md</code></td>
-              <td>沉淀 6 步闭环 2D 动漫制作手册与完整可复现 ROG 超分/剪辑/72 格追踪脚本。</td>
-              <td>经验未制度化沉淀，后续 Agent 易重复踩坑。</td>
+              <td><code>AI-Scientist-Exec/director_flow.py</code></td>
+              <td>支持 <code>360p</code> 低成本试拍（降本 66.7%）及 <code>开场定格</code>+<code>尾帧定格</code> 首尾双帧透传。</td>
+            </tr>
+            <tr>
+              <td><code>AI-Scientist-Exec/director_jobs.py</code></td>
+              <td>零额外解码 <code>clip_border_fault(motion, grid=(2,2))</code> 黑边/圆角遮罩机检并接入 <code>fatal</code> 自动退回门禁。</td>
+            </tr>
+            <tr>
+              <td><code>AI-Scientist-Exec/director_post.py</code></td>
+              <td>沉淀 <code>GRADES['anime_cel']</code>、<code>beat_grid()</code>、<code>impact_filter()</code> 与 <code>anime_upscale_cmd()</code> 后期模块。</td>
             </tr>
           </tbody>
         </table>
@@ -589,7 +667,7 @@
     </section>
 
     <footer>
-      <span>Cantus Director · AI-Scientist-2 视频复现与产品线优化展厅</span>
+      <span>Cantus Director · AI-Scientist-2 动漫视频复现展厅（V2 Lovart 旗舰 4K 版）</span>
       <span>Hosted at liuguangrui.top/cantus-director-anime/</span>
     </footer>
   </main>
@@ -601,7 +679,6 @@
   </div>
 
   <script>
-    // Auto-pause other videos whenever one starts playing
     const allVideos = () => Array.from(document.querySelectorAll('video'));
     document.addEventListener('play', (e) => {
       if (e.target && e.target.tagName === 'VIDEO') {
@@ -609,7 +686,6 @@
       }
     }, true);
 
-    // Theater edition switcher
     document.querySelectorAll('.theater').forEach((box) => {
       const id = box.dataset.theater;
       const vid = document.getElementById('vid-' + id);
@@ -637,7 +713,6 @@
       });
     });
 
-    // Lightbox for storyboards & 2K keyframes
     const lb = document.getElementById('lightbox');
     const lbImg = document.getElementById('lb-img');
     const lbCap = document.getElementById('lb-cap');
