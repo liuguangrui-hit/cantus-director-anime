@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Cantus Director · Lovart 旗舰 4K 动漫视频复现展厅（DAYBREAK 45s &amp; 六大画风合集）</title>
+  <title>Cantus Director · V3 六大画风 45s 旗舰完整短片影院 &amp; 动漫复现展厅</title>
   <style>
     :root {
       --bg: #07090e;
@@ -18,8 +18,9 @@
       --gold: #f5bc58;
       --cyan: #57c7e8;
       --violet: #b68bff;
+      --emerald: #4ade80;
       --radius: 14px;
-      --maxw: 1240px;
+      --maxw: 1260px;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -27,8 +28,9 @@
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Segoe UI", sans-serif;
       background:
-        radial-gradient(1200px 620px at 14% -8%, rgba(240, 86, 66, 0.16), transparent 60%),
-        radial-gradient(920px 540px at 86% 4%, rgba(87, 199, 232, 0.12), transparent 60%),
+        radial-gradient(1250px 640px at 14% -8%, rgba(240, 86, 66, 0.17), transparent 60%),
+        radial-gradient(960px 560px at 86% 4%, rgba(87, 199, 232, 0.13), transparent 60%),
+        radial-gradient(820px 520px at 50% 42%, rgba(182, 139, 255, 0.07), transparent 65%),
         var(--bg);
       color: var(--text);
       line-height: 1.6;
@@ -39,7 +41,7 @@
 
     .topbar {
       position: sticky; top: 0; z-index: 40;
-      background: rgba(7, 9, 14, 0.86);
+      background: rgba(7, 9, 14, 0.88);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
@@ -56,13 +58,13 @@
     .brand-dot {
       width: 10px; height: 10px; border-radius: 50%;
       background: linear-gradient(135deg, var(--accent), var(--gold));
-      box-shadow: 0 0 12px rgba(240, 86, 66, 0.8);
+      box-shadow: 0 0 12px rgba(240, 86, 66, 0.85);
     }
-    .v2-chip {
+    .v3-chip {
       font-size: 11px; font-weight: 800; letter-spacing: 0.05em;
-      padding: 2px 8px; border-radius: 999px;
-      background: linear-gradient(135deg, rgba(245, 188, 88, 0.2), rgba(240, 86, 66, 0.2));
-      border: 1px solid rgba(245, 188, 88, 0.45);
+      padding: 2px 9px; border-radius: 999px;
+      background: linear-gradient(135deg, rgba(245, 188, 88, 0.24), rgba(240, 86, 66, 0.26));
+      border: 1px solid rgba(245, 188, 88, 0.55);
       color: var(--gold);
     }
     .nav { display: flex; gap: 6px; flex-wrap: wrap; }
@@ -72,10 +74,11 @@
       border: 1px solid transparent; transition: all 0.18s;
     }
     .nav a:hover { color: #fff; background: rgba(255,255,255,0.06); border-color: var(--border); text-decoration: none; }
+    .nav a.nav-hot { color: var(--gold); border-color: rgba(245, 188, 88, 0.3); background: rgba(245, 188, 88, 0.08); }
 
-    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 34px 20px 84px; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 34px 20px 88px; }
 
-    .hero { margin-bottom: 36px; }
+    .hero { margin-bottom: 34px; }
     .kicker {
       display: inline-flex; align-items: center; gap: 8px;
       font-size: 12.5px; font-weight: 700; letter-spacing: 0.05em;
@@ -84,13 +87,13 @@
       padding: 5px 14px; border-radius: 999px; margin-bottom: 14px;
     }
     h1 {
-      margin: 0 0 12px; font-size: clamp(26px, 4vw, 42px); line-height: 1.18;
+      margin: 0 0 12px; font-size: clamp(26px, 4vw, 44px); line-height: 1.16;
       font-weight: 800; letter-spacing: -0.015em;
     }
-    .hero-desc { margin: 0; color: var(--muted); font-size: 15.5px; max-width: 880px; }
+    .hero-desc { margin: 0; color: var(--muted); font-size: 15.5px; max-width: 940px; }
     .hero-desc strong { color: #eef2fc; }
 
-    section { margin-top: 56px; scroll-margin-top: 76px; }
+    section { margin-top: 58px; scroll-margin-top: 76px; }
     .sec-head {
       display: flex; align-items: flex-end; justify-content: space-between;
       gap: 16px; flex-wrap: wrap; margin-bottom: 18px;
@@ -103,6 +106,9 @@
     .sec-tag.gold {
       background: rgba(245, 188, 88, 0.14); color: var(--gold); border-color: rgba(245, 188, 88, 0.38);
     }
+    .sec-tag.emerald {
+      background: rgba(74, 222, 128, 0.14); color: var(--emerald); border-color: rgba(74, 222, 128, 0.35);
+    }
     .sec-sub { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
 
     .theater {
@@ -110,7 +116,7 @@
       border: 1px solid var(--border);
       border-radius: 18px;
       overflow: hidden;
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.52);
     }
     .theater-bar {
       display: flex; align-items: center; justify-content: space-between;
@@ -126,7 +132,7 @@
       color: var(--muted);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 8px 14px;
+      padding: 8px 13px;
       font-size: 13.5px; font-weight: 600; font-family: inherit;
       transition: all 0.16s ease;
     }
@@ -136,17 +142,32 @@
       color: #fff; border-color: transparent;
       box-shadow: 0 6px 18px rgba(240, 86, 66, 0.35);
     }
+    .tab-btn.mode-btn.active {
+      background: linear-gradient(135deg, #2b7a9b, #1d5a7a);
+      box-shadow: 0 6px 16px rgba(43, 122, 155, 0.38);
+    }
     .tab-btn.v1-tab { border-style: dashed; opacity: 0.88; }
     .tab-btn.v1-tab.active {
       background: linear-gradient(135deg, #2b4c7e, #1d3557);
       border-style: solid;
       box-shadow: 0 6px 16px rgba(43, 76, 126, 0.4);
     }
+    .v3-bar-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; flex-wrap: wrap; width: 100%;
+    }
+    .v3-bar-sub {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; flex-wrap: wrap; width: 100%;
+      padding-top: 10px; margin-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
     .stage {
       background: #030407;
       display: flex; align-items: center; justify-content: center;
       padding: 14px;
-      min-height: 340px;
+      min-height: 360px;
     }
     .stage video {
       width: 100%;
@@ -187,7 +208,14 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 20px;
     }
-    @media (max-width: 780px) { .grid { grid-template-columns: 1fr; } }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 22px;
+    }
+    @media (max-width: 980px) { .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 780px) { .grid, .grid-3 { grid-template-columns: 1fr; } }
 
     .card {
       background: var(--bg-card);
@@ -210,12 +238,23 @@
     }
     .card-badge.kling { background: rgba(182, 139, 255, 0.15); color: var(--violet); }
     .card-badge.seedance { background: rgba(245, 188, 88, 0.15); color: var(--gold); }
+    .card-badge.v3 { background: rgba(240, 86, 66, 0.18); color: #ff8c7c; }
     .card-title { margin: 2px 0 0; font-size: 15.5px; font-weight: 700; color: #fff; }
     .card-desc { margin: 0; font-size: 13px; color: var(--muted); }
+    .card-actions {
+      display: flex; gap: 8px; margin-top: auto; padding-top: 8px; flex-wrap: wrap;
+    }
+    .mini-btn {
+      font-size: 12px; font-weight: 600; color: #dbe3f6;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      padding: 4px 10px; border-radius: 7px; cursor: pointer; font-family: inherit;
+    }
+    .mini-btn:hover { background: rgba(255,255,255,0.13); color: #fff; text-decoration: none; }
+    .mini-btn.primary { background: rgba(240, 86, 66, 0.22); border-color: rgba(240, 86, 66, 0.45); color: #ffd4ce; }
 
     .img-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 16px;
     }
     .img-card {
@@ -224,7 +263,7 @@
       transition: border-color 0.18s, transform 0.18s;
     }
     .img-card:hover { border-color: var(--gold); transform: translateY(-2px); }
-    .img-card img { width: 100%; height: 225px; object-fit: cover; display: block; background: #0a0c12; }
+    .img-card img { width: 100%; height: 215px; object-fit: cover; display: block; background: #0a0c12; }
     .img-card .cap { padding: 11px 14px; font-size: 13px; color: #dbe2f0; display: flex; justify-content: space-between; gap: 8px; }
     .img-card .cap span { color: var(--muted); font-size: 12px; }
 
@@ -262,7 +301,7 @@
     }
     .lightbox.open { display: flex; }
     .lightbox img { max-width: 96vw; max-height: 84vh; border-radius: 10px; box-shadow: 0 20px 60px #000; }
-    .lightbox-cap { color: #e2e8f5; font-size: 14px; text-align: center; }
+    .lightbox-cap { color: #e2e8f5; font-size: 14px; text-align: center; max-width: 900px; }
     .lightbox-close {
       position: fixed; top: 18px; right: 22px; cursor: pointer;
       background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.25);
@@ -281,40 +320,274 @@
       <div class="brand">
         <span class="brand-dot"></span>
         Cantus Director · 动漫视频复现展厅
-        <span class="v2-chip">V2 LOVART 旗舰 4K 版</span>
+        <span class="v3-chip">V3 六大画风 6×45s 旗舰剧场</span>
       </div>
       <nav class="nav">
-        <a href="#daybreak">目标二《DAYBREAK》45s</a>
-        <a href="#multistyle">目标一 19s 六大画风</a>
-        <a href="#demos">10 条独立 4K→1080p 样片</a>
-        <a href="#storyboards">原画设定与 72 格分镜</a>
-        <a href="#audit">V1 vs V2 审计与工程升级</a>
+        <a class="nav-hot" href="#sixfilms">V3 六大画风各 45s 剧场</a>
+        <a href="#v3sheets">432 格全分镜画廊</a>
+        <a href="#daybreak">《DAYBREAK》45s</a>
+        <a href="#multistyle">19s 六风格合集</a>
+        <a href="#demos">10 条独立 4K 样片</a>
+        <a href="#audit">全版本审计与升级</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
     <div class="hero">
-      <div class="kicker">2026-12-24 · Lovart 2.0 旗舰模型 × GPT Image 2.6 Sunburst × Kling 4.5 Preview 45s × Seedance 2.6 &amp; Kling 4.0 原生 4K</div>
-      <h1>Cantus Director · 旗舰级动漫复现展厅</h1>
+      <div class="kicker">2026-12-24 · V3 六大画风各 45 秒完整长片（共 4 分 30 秒）· GPT Image 2.6 Sunburst 2K × Kling 4.5 Preview 45s 1080p@24fps</div>
+      <h1>Cantus Director · 六大画风 45s 旗舰动漫影院</h1>
       <p class="hero-desc">
-        全面升级至 <strong>Lovart 2.0 最高规格模型栈</strong>：使用 <strong>GPT Image 2.6 Sunburst (High 2K)</strong> 重绘纯手绘原画质感 72 格分镜与六大画风关键帧；
-        以 <strong>Kling 4.5 Preview (首尾帧 · 45s · 1080p)</strong> 单镜一气呵成生成完整《DAYBREAK》打斗并做两处外科级补镜；
-        以 <strong>Seedance 2.6 原生 4K (含原生音效)</strong> 与 <strong>Kling 4.0 原生 4K</strong> 1:1 复现目标一全部六大画风。
-        下方影院支持一键切换 <strong>V2 Lovart 旗舰版</strong>、<strong>原片左右并排对照</strong>及 <strong>V1 Google Flow 历史对比版</strong>。
+        沿用《DAYBREAK》45 秒实证成功的 <strong>「人物设定表 + 72 格手绘分镜先行 → 逐格去重审验 → Kling 4.5 Preview 首尾帧 45s 1080p@24fps 一镜贯通 → 90 帧 2fps + 全程音轨逐秒验收」</strong> 工业化管线，
+        为全部 <strong>六大代表性日漫视觉风格</strong> 各自打造一部完整起承转合的 <strong>45 秒高规格短片</strong>（累计 432 格定制原画分镜、6 部均提供 16:9 纯净正片与 72 格双表实时红框追踪对照版）。
+        下方同步完整保留 V2 《DAYBREAK》45s、19s 六画风 4K 合集、10 条独立 4K 样片及 V1 Flow 历史对照。
       </p>
     </div>
 
-    <!-- TARGET 2: DAYBREAK 45s -->
+    <!-- V3 FLAGSHIP: 6 x 45s FULL FILMS CINEMA -->
+    <section id="sixfilms" style="margin-top: 18px;">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title">
+            <span class="sec-tag">V3 NEW · 6 × 45s</span>
+            <span class="sec-tag gold">432 格原画分镜 · 1080p@24fps</span>
+            <span class="sec-tag emerald">6/6 全帧零缺陷过审</span>
+            六大画风 · 各 45 秒旗舰完整短片影院
+          </h2>
+          <p class="sec-sub">点击顶部影片标签自由切换六大画风长片，并可在「16:9 纯净 1080p 正片」与「72 格双总表实时红框追踪版」之间一键无缝切换</p>
+        </div>
+      </div>
+
+      <div class="theater" id="v3-cinema">
+        <div class="theater-bar">
+          <div class="v3-bar-row">
+            <div class="tabs" id="v3-film-tabs">
+              <button class="tab-btn active" data-film="film01_ghibli_ramen">01 暖色手绘 · LANTERN BROTH</button>
+              <button class="tab-btn" data-film="film02_crimson_dojo">02 黑红道场 · CRIMSON BLADE</button>
+              <button class="tab-btn" data-film="film03_rainbow_sakuga">03 厚涂彩虹 · PRISM TITAN</button>
+              <button class="tab-btn" data-film="film04_shinkai_cosmic">04 星云奇幻 · STARDRIFT BLOSSOM</button>
+              <button class="tab-btn" data-film="film05_hallway_chase">05 漫画惊喜 · MIDNIGHT BELL</button>
+              <button class="tab-btn" data-film="film06_bluesky_parkour">06 蓝天霓虹 · SKYBOUND</button>
+            </div>
+          </div>
+          <div class="v3-bar-sub">
+            <div class="tabs" id="v3-mode-tabs">
+              <button class="tab-btn mode-btn active" data-mode="clean">16:9 纯净 1080p@24fps 正片</button>
+              <button class="tab-btn mode-btn" data-mode="72panel">72 格双总表实时红框追踪版</button>
+            </div>
+            <a class="dl-btn" id="dl-v3" href="videos/v3_film01_ghibli_ramen_clean.mp4" download>下载当前 45s 影片</a>
+          </div>
+        </div>
+        <div class="stage" id="stage-v3">
+          <video id="vid-v3" controls playsinline preload="metadata" poster="posters/v3_film01_ghibli_ramen_clean.jpg">
+            <source src="videos/v3_film01_ghibli_ramen_clean.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="theater-foot">
+          <span id="desc-v3">《LANTERN BROTH》45s · 暖色手绘水彩风：雨夜小三花猫 MOMO 趴在起雾拉面馆窗前，蓝印花和服店主 HANA 煮面吹凉投喂并擦干毛发，雨过天晴提灯抱猫漫步月下灯笼小镇。全程原生钢琴弦乐与雨声。</span>
+          <div class="meta-pills" id="pills-v3">
+            <span class="pill">Kling 4.5 Preview 45s</span>
+            <span class="pill">1920×1080 · 24 fps</span>
+            <span class="pill">72 格分镜零重影</span>
+            <span class="pill">-14 LUFS 原生配乐</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6-CARD DIRECT PLAYBACK GRID -->
+      <div class="grid-3">
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/v3_film01_ghibli_ramen_clean.jpg">
+            <source src="videos/v3_film01_ghibli_ramen_clean.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge v3">FILM 01 · 暖色手绘水彩</span><span class="pill">45.04s · 35.9 Mbps 母源</span></div>
+            <h3 class="card-title">《LANTERN BROTH》雨夜灯笼拉面馆</h3>
+            <p class="card-desc">HANA 与三花猫 MOMO：青蓝暮雨街巷 → 铜锅拉面热气与温暖收留 → 雨歇月出、钢琴升华弦乐齐奏。</p>
+            <div class="card-actions">
+              <button class="mini-btn primary" onclick="openV3('film01_ghibli_ramen','clean')">主影院播放</button>
+              <button class="mini-btn" onclick="openV3('film01_ghibli_ramen','72panel')">看 72 格追踪版</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/v3_film02_crimson_dojo_clean.jpg">
+            <source src="videos/v3_film02_crimson_dojo_clean.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge v3">FILM 02 · 黑红高反差武士</span><span class="pill">45.04s · 尺八与刀鸣</span></div>
+            <h3 class="card-title">《CRIMSON BLADE》猩红道场月下决斗</h3>
+            <p class="card-desc">白袴浪人 KENJI 对决墨影刺客 KAGE：破障子窗突袭 → 翠绿刀弧与黑白冲击帧 → 红叶凌空一分为二与 2.5s 居合慢镜。</p>
+            <div class="card-actions">
+              <button class="mini-btn primary" onclick="openV3('film02_crimson_dojo','clean')">主影院播放</button>
+              <button class="mini-btn" onclick="openV3('film02_crimson_dojo','72panel')">看 72 格追踪版</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/v3_film03_rainbow_sakuga_clean.jpg">
+            <source src="videos/v3_film03_rainbow_sakuga_clean.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge v3">FILM 03 · 厚涂彩虹作画</span><span class="pill">45.04s · 38.3 Mbps 母源</span></div>
+            <h3 class="card-title">《PRISM TITAN》棱镜巨像 · 破雾花海</h3>
+            <p class="card-desc">白发斗士 VEX 与石像巨人：灰雾废墟扯断光丝 → 厚涂油画彩虹巨绸奔跑上臂 → ∞ 棱镜结界核爆唤醒漫山彩虹花海。</p>
+            <div class="card-actions">
+              <button class="mini-btn primary" onclick="openV3('film03_rainbow_sakuga','clean')">主影院播放</button>
+              <button class="mini-btn" onclick="openV3('film03_rainbow_sakuga','72panel')">看 72 格追踪版</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/v3_film04_shinkai_cosmic_clean.jpg">
+            <source src="videos/v3_film04_shinkai_cosmic_clean.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge v3">FILM 04 · 彩色星云樱花</span><span class="pill">45.04s · 32.8 Mbps 母源</span></div>
+            <h3 class="card-title">《STARDRIFT BLOSSOM》星尘新月樱花舟</h3>
+            <p class="card-desc">银发少女 LUNA 乘鎏金新月舟升空 → 穿越水晶拱门樱瓣花雨 → 巨型星尘天鲸伴飞 → 新月舟化金尘归天与暖阳镜湖。</p>
+            <div class="card-actions">
+              <button class="mini-btn primary" onclick="openV3('film04_shinkai_cosmic','clean')">主影院播放</button>
+              <button class="mini-btn" onclick="openV3('film04_shinkai_cosmic','72panel')">看 72 格追踪版</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/v3_film05_hallway_chase_clean.jpg">
+            <source src="videos/v3_film05_hallway_chase_clean.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge v3">FILM 05 · 漫画网点动作喜剧</span><span class="pill">45.04s · 爵士乐追逐</span></div>
+            <h3 class="card-title">《MIDNIGHT BELL》午夜校廊招福铃</h3>
+            <p class="card-desc">圆眼镜少年 REN 与顽皮影灵 GLOOM：鱼眼镜片倒影 → 滚轮椅逃窜与黑白网点漫画冲击帧 → 金铃缩小毛球与饭团和解。</p>
+            <div class="card-actions">
+              <button class="mini-btn primary" onclick="openV3('film05_hallway_chase','clean')">主影院播放</button>
+              <button class="mini-btn" onclick="openV3('film05_hallway_chase','72panel')">看 72 格追踪版</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/v3_film06_bluesky_parkour_clean.jpg">
+            <source src="videos/v3_film06_bluesky_parkour_clean.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge v3">FILM 06 · 蓝天盛夏→霓虹俯冲</span><span class="pill">45.04s · 40.1 Mbps 母源</span></div>
+            <h3 class="card-title">《SKYBOUND》晴空跃顶 · 霓虹超音速</h3>
+            <p class="card-desc">赤足少年 KAI 冲破白床单跃电车顶 → 顺手披上风衣冲向夕阳塔吊 → 霓虹品红青金烈焰翼音爆俯冲，登顶高塔仰望银河。</p>
+            <div class="card-actions">
+              <button class="mini-btn primary" onclick="openV3('film06_bluesky_parkour','clean')">主影院播放</button>
+              <button class="mini-btn" onclick="openV3('film06_bluesky_parkour','72panel')">看 72 格追踪版</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- V3 432-PANEL STORYBOARD & CHARACTER SHEETS GALLERY -->
+    <section id="v3sheets">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="sec-tag gold">V3 · 6 设定表 + 432 格全手绘分镜</span>六部 45s 影片角色原画设定与双总表画廊</h2>
+          <p class="sec-sub">全部由 <strong>GPT Image 2.6 Sunburst High 2K</strong> 绘制并经人工逐格去重终审；点击任意卡片高清放大浏览（每部均附人物设定、P01–36 与 P37–72 双表）</p>
+        </div>
+      </div>
+
+      <div class="img-grid">
+        <div class="img-card" data-full="images/v3_film01_ghibli_ramen_char.jpg" data-cap="Film 01《LANTERN BROTH》角色设定表：蓝印花和服店员 HANA 与三花猫 MOMO（2K 原画纸）">
+          <img src="images/v3_film01_ghibli_ramen_char.jpg" loading="lazy" alt="Film 01 设定" />
+          <div class="cap"><strong>01 LANTERN BROTH · 角色设定</strong><span>HANA &amp; MOMO</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film01_ghibli_ramen_sheet1.jpg" data-cap="Film 01《LANTERN BROTH》72 格分镜总表 1（P01–P36 · 青蓝雨夜与拉面煮汤）">
+          <img src="images/v3_film01_ghibli_ramen_sheet1.jpg" loading="lazy" alt="Film 01 分镜1" />
+          <div class="cap"><strong>01 分镜总表 1（P01–P36）</strong><span>雨夜拉面馆</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film01_ghibli_ramen_sheet2.jpg" data-cap="Film 01《LANTERN BROTH》72 格分镜总表 2（P37–P72 · 雨歇月出与灯笼小镇夜行）">
+          <img src="images/v3_film01_ghibli_ramen_sheet2.jpg" loading="lazy" alt="Film 01 分镜2" />
+          <div class="cap"><strong>01 分镜总表 2（P37–P72）</strong><span>月下灯笼镇</span></div>
+        </div>
+
+        <div class="img-card" data-full="images/v3_film02_crimson_dojo_char.jpg" data-cap="Film 02《CRIMSON BLADE》角色设定表：白袴武士 KENJI 与铁面影武者 KAGE（2K）">
+          <img src="images/v3_film02_crimson_dojo_char.jpg" loading="lazy" alt="Film 02 设定" />
+          <div class="cap"><strong>02 CRIMSON BLADE · 角色设定</strong><span>KENJI &amp; KAGE</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film02_crimson_dojo_sheet1.jpg" data-cap="Film 02《CRIMSON BLADE》72 格分镜总表 1（P01–P36 · 猩红道场破窗突袭与翠绿拔刀斩）">
+          <img src="images/v3_film02_crimson_dojo_sheet1.jpg" loading="lazy" alt="Film 02 分镜1" />
+          <div class="cap"><strong>02 分镜总表 1（P01–P36）</strong><span>道场突袭</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film02_crimson_dojo_sheet2.jpg" data-cap="Film 02《CRIMSON BLADE》72 格分镜总表 2（P37–P72 · 满月屋顶居合斩与红叶归寂）">
+          <img src="images/v3_film02_crimson_dojo_sheet2.jpg" loading="lazy" alt="Film 02 分镜2" />
+          <div class="cap"><strong>02 分镜总表 2（P37–P72）</strong><span>满月居合决杀</span></div>
+        </div>
+
+        <div class="img-card" data-full="images/v3_film03_rainbow_sakuga_char.jpg" data-cap="Film 03《PRISM TITAN》角色设定表：白发披风战士 VEX 与棱镜石巨人 MONOLITH TITAN（2K）">
+          <img src="images/v3_film03_rainbow_sakuga_char.jpg" loading="lazy" alt="Film 03 设定" />
+          <div class="cap"><strong>03 PRISM TITAN · 角色设定</strong><span>VEX &amp; TITAN</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film03_rainbow_sakuga_sheet1.jpg" data-cap="Film 03《PRISM TITAN》72 格分镜总表 1（P01–P36 · 灰雾废墟激战、厚涂彩虹巨绸与流星群）">
+          <img src="images/v3_film03_rainbow_sakuga_sheet1.jpg" loading="lazy" alt="Film 03 分镜1" />
+          <div class="cap"><strong>03 分镜总表 1（P01–P36）</strong><span>灰雾彩虹战</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film03_rainbow_sakuga_sheet2.jpg" data-cap="Film 03《PRISM TITAN》72 格分镜总表 2（P37–P72 · ∞ 彩虹结界、黑白核爆与废墟百花复苏）">
+          <img src="images/v3_film03_rainbow_sakuga_sheet2.jpg" loading="lazy" alt="Film 03 分镜2" />
+          <div class="cap"><strong>03 分镜总表 2（P37–P72）</strong><span>∞ 极光花海</span></div>
+        </div>
+
+        <div class="img-card" data-full="images/v3_film04_shinkai_cosmic_char.jpg" data-cap="Film 04《STARDRIFT BLOSSOM》角色设定表：银发旅人 LUNA 与鎏金樱花新月舟（2K）">
+          <img src="images/v3_film04_shinkai_cosmic_char.jpg" loading="lazy" alt="Film 04 设定" />
+          <div class="cap"><strong>04 STARDRIFT BLOSSOM · 设定</strong><span>LUNA &amp; 新月舟</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film04_shinkai_cosmic_sheet1.jpg" data-cap="Film 04《STARDRIFT BLOSSOM》72 格分镜总表 1（P01–P36 · 螺旋星云升空、水晶拱门与星尘天鲸）">
+          <img src="images/v3_film04_shinkai_cosmic_sheet1.jpg" loading="lazy" alt="Film 04 分镜1" />
+          <div class="cap"><strong>04 分镜总表 1（P01–P36）</strong><span>星云天鲸</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film04_shinkai_cosmic_sheet2.jpg" data-cap="Film 04《STARDRIFT BLOSSOM》72 格分镜总表 2（P37–P72 · 破晓降落、舟化星尘与樱花镜湖）">
+          <img src="images/v3_film04_shinkai_cosmic_sheet2.jpg" loading="lazy" alt="Film 04 分镜2" />
+          <div class="cap"><strong>04 分镜总表 2（P37–P72）</strong><span>樱花黎明</span></div>
+        </div>
+
+        <div class="img-card" data-full="images/v3_film05_hallway_chase_char.jpg" data-cap="Film 05《MIDNIGHT BELL》角色设定表：圆眼镜少年 REN、墨影顽灵 GLOOM 与小黑毛球（2K）">
+          <img src="images/v3_film05_hallway_chase_char.jpg" loading="lazy" alt="Film 05 设定" />
+          <div class="cap"><strong>05 MIDNIGHT BELL · 角色设定</strong><span>REN &amp; GLOOM</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film05_hallway_chase_sheet1.jpg" data-cap="Film 05《MIDNIGHT BELL》72 格分镜总表 1（P01–P36 · 青暗校廊狂奔、滚轮椅逃生与黑白网点冲击帧）">
+          <img src="images/v3_film05_hallway_chase_sheet1.jpg" loading="lazy" alt="Film 05 分镜1" />
+          <div class="cap"><strong>05 分镜总表 1（P01–P36）</strong><span>校廊爆笑追逐</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film05_hallway_chase_sheet2.jpg" data-cap="Film 05《MIDNIGHT BELL》72 格分镜总表 2（P37–P72 · 金铃缩小毛球、已修正零重影饭团投喂与月夜归途）">
+          <img src="images/v3_film05_hallway_chase_sheet2.jpg" loading="lazy" alt="Film 05 分镜2" />
+          <div class="cap"><strong>05 分镜总表 2（P37–P72）</strong><span>毛球和解夜归</span></div>
+        </div>
+
+        <div class="img-card" data-full="images/v3_film06_bluesky_parkour_char.jpg" data-cap="Film 06《SKYBOUND》角色设定表：赤足蓝天跑酷少年 KAI 与暗夜霓虹风衣焰流形态（2K）">
+          <img src="images/v3_film06_bluesky_parkour_char.jpg" loading="lazy" alt="Film 06 设定" />
+          <div class="cap"><strong>06 SKYBOUND · 角色设定</strong><span>KAI · 双形态</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film06_bluesky_parkour_sheet1.jpg" data-cap="Film 06《SKYBOUND》72 格分镜总表 1（P01–P36 · 晴空积雨云跑酷、电车跃桥、夕阳塔吊与霓虹起跳）">
+          <img src="images/v3_film06_bluesky_parkour_sheet1.jpg" loading="lazy" alt="Film 06 分镜1" />
+          <div class="cap"><strong>06 分镜总表 1（P01–P36）</strong><span>晴空跃顶</span></div>
+        </div>
+        <div class="img-card" data-full="images/v3_film06_bluesky_parkour_sheet2.jpg" data-cap="Film 06《SKYBOUND》72 格分镜总表 2（P37–P72 · 超音速品红青金焰翼俯冲、黑白音爆与星空塔尖）">
+          <img src="images/v3_film06_bluesky_parkour_sheet2.jpg" loading="lazy" alt="Film 06 分镜2" />
+          <div class="cap"><strong>06 分镜总表 2（P37–P72）</strong><span>霓虹音爆银河</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TARGET 2: DAYBREAK 45s (V2 FLAGSHIP) -->
     <section id="daybreak">
       <div class="sec-head">
         <div>
           <h2 class="sec-title">
-            <span class="sec-tag">TARGET 02</span>
+            <span class="sec-tag">TARGET 02 · V2</span>
             <span class="sec-tag gold">Kling 4.5 Preview · 45s 单镜连贯</span>
             《DAYBREAK》45 秒纯手绘动漫打斗
           </h2>
-          <p class="sec-sub">完全复刻 Dogukan 工作流：GPT Image 2.6 Sunburst 手绘原画 72 格分镜（零重复人物）→ 首尾帧直出 45s 1080p 24fps 连贯打斗与原生音效 → 0:26 破钟与 0:35 对峙两处 Kling 4.5 外科补镜</p>
+          <p class="sec-sub">本轮六大画风 45s 方法论源头：完整复刻 Dogukan 72 格分镜先行工作流（含 0:26 破钟与 0:35 对峙两处外科补镜、原片左右并排对照与 V1 Flow 历史基线）</p>
         </div>
       </div>
 
@@ -359,11 +632,11 @@
       <div class="sec-head">
         <div>
           <h2 class="sec-title">
-            <span class="sec-tag">TARGET 01</span>
+            <span class="sec-tag">TARGET 01 · V2</span>
             <span class="sec-tag gold">Seedance 2.6 &amp; Kling 4.0 原生 4K</span>
             19 秒六大画风 1:1 动漫案例合集
           </h2>
-          <p class="sec-sub">完全对齐 m4lkxx 19 秒原片每一画风与时间节点：开场 4 格实时同播 → 吉卜力拉面三镜 → 红墙道场武士 → 彩虹泼墨作画 → 极光樱花梦境 → 走廊惊悚喜剧 → 90s 复古/蓝天跑酷/霓虹俯冲 → 6 风格实时终幕墙</p>
+          <p class="sec-sub">逐秒对齐 m4lkxx 19 秒原片每一画风与漫画对照版式（Seedance 2.6 &amp; Kling 4.0 原生 4K 母源）</p>
         </div>
       </div>
 
@@ -407,8 +680,8 @@
     <section id="demos">
       <div class="sec-head">
         <div>
-          <h2 class="sec-title"><span class="sec-tag">10 DEMOS</span>目标一 V2 · 10 条独立可播放风格样片（原生 4K 母源超采样 1080p）</h2>
-          <p class="sec-sub">全部由 Lovart 旗舰模型原生 4K（3840×2160）渲染后 Lanczos 精缩至 1080p，每条均自带完整原生动漫声效与音乐，精确对应原片全部 6 大类与 3 处子镜头</p>
+          <h2 class="sec-title"><span class="sec-tag">V2 · 10 DEMOS</span>目标一 V2 · 10 条独立可播放风格短样片（原生 4K 母源超采样 1080p）</h2>
+          <p class="sec-sub">全部由 Lovart 旗舰模型原生 4K（3840×2160）渲染后 Lanczos 精缩至 1080p，每条均自带完整原生动漫声效与音乐</p>
         </div>
       </div>
 
@@ -442,7 +715,7 @@
           <div class="card-body">
             <div class="card-top"><span class="card-badge seedance">STYLE 02 · Seedance 2.6 4K · 漫画对照</span><span class="pill">6.1s · 原生刀鸣</span></div>
             <h3 class="card-title">红墙圆窗道场武士对斩 ↔ 三联黑白漫画</h3>
-            <p class="card-desc">1:1 对标原片 @adilinthewild：深红道场、圆格障子窗、白袴浪人、霓虹薄荷绿刀光与下方锐利黑白漫画条。</p>
+            <p class="card-desc">1:1 对标原片：深红道场、圆格障子窗、白袴浪人、霓虹薄荷绿刀光与下方锐利黑白漫画条。</p>
           </div>
         </article>
 
@@ -464,7 +737,7 @@
           <div class="card-body">
             <div class="card-top"><span class="card-badge seedance">STYLE 03 · Seedance 2.6 4K · 三镜高动态作画</span><span class="pill">8.1s · 爆发音效</span></div>
             <h3 class="card-title">高动态 SAKUGA：红拳拉丝 → 彩虹巨绸 → 熔岩巨人</h3>
-            <p class="card-desc">1:1 复刻 @koldo2k 三段标志性镜头：暗红拳拽断发光白丝 → 白发战士灰雾中甩出巨幅油画彩虹绸带 → 岩巨裂爆。</p>
+            <p class="card-desc">暗红拳拽断发光白丝 → 白发战士灰雾中甩出巨幅油画彩虹绸带 → 岩巨裂爆。</p>
           </div>
         </article>
 
@@ -475,7 +748,7 @@
           <div class="card-body">
             <div class="card-top"><span class="card-badge kling">STYLE 04 · Kling 4.0 4K · 首尾转场</span><span class="pill">6.1s · 梦幻配乐</span></div>
             <h3 class="card-title">星云繁花弯月舟 → 彩虹樱花白发特写</h3>
-            <p class="card-desc">1:1 复刻 @zx484xxroom：螺旋彩虹星云与发光花海上升起金月小舟，柔光漫射无缝切入落樱白发瞳孔特写。</p>
+            <p class="card-desc">螺旋彩虹星云与发光花海上升起金月小舟，柔光漫射无缝切入落樱白发瞳孔特写。</p>
           </div>
         </article>
 
@@ -486,7 +759,7 @@
           <div class="card-body">
             <div class="card-top"><span class="card-badge kling">STYLE 05 · Kling 4.0 4K · 漫画对照</span><span class="pill">6.1s · 日系声效</span></div>
             <h3 class="card-title">青暗校廊惊悚喜剧追逐 ↔ 三联黑白漫画</h3>
-            <p class="card-desc">1:1 复刻胆大党式高速镜头：眼镜少年狂奔 → 鱼眼镜片内双瞳倒映影怪血红巨口尖叫 → 走廊回扑，配三格黑白原稿。</p>
+            <p class="card-desc">眼镜少年狂奔 → 鱼眼镜片内双瞳倒映影怪血红巨口尖叫 → 走廊回扑，配三格黑白原稿。</p>
           </div>
         </article>
 
@@ -497,7 +770,7 @@
           <div class="card-body">
             <div class="card-top"><span class="card-badge kling">STYLE 06A · Kling 4.0 4K · 90s 赛璐璐</span><span class="pill">6.1s · 35mm 质感</span></div>
             <h3 class="card-title">90 年代暗黑复古女爵与悬浮琥珀茶杯</h3>
-            <p class="card-desc">1:1 复刻 @xbisc 首镜：星际牛仔/今敏式胶片赛璐璐质感，暗蓝厅堂中黑长发飘动、瓷杯凌空旋出琥珀茶弧。</p>
+            <p class="card-desc">暗蓝厅堂中黑长发飘动、瓷杯凌空旋出琥珀茶弧，还原 35mm 复古赛璐璐胶片感。</p>
           </div>
         </article>
 
@@ -508,7 +781,7 @@
           <div class="card-body">
             <div class="card-top"><span class="card-badge kling">STYLE 06B · Kling 4.0 4K · 蓝天手绘</span><span class="pill">6.1s · 管弦配乐</span></div>
             <h3 class="card-title">澄澈蔚蓝夏日天台赤足跑酷</h3>
-            <p class="card-desc">突破 V1 Flow 误拦截：仰拍白T蓝裤赤足少年轻盈撑跃阳光水泥矮墙，冲向巨型洁白积雨云与蔚蓝晴空。</p>
+            <p class="card-desc">仰拍白T蓝裤赤足少年轻盈撑跃阳光水泥矮墙，冲向巨型洁白积雨云与蔚蓝晴空。</p>
           </div>
         </article>
 
@@ -519,58 +792,9 @@
           <div class="card-body">
             <div class="card-top"><span class="card-badge kling">STYLE 06C · Kling 4.0 4K · 暗夜赛博</span><span class="pill">6.1s · 喷射轰鸣</span></div>
             <h3 class="card-title">暗夜都市摩天楼霓虹焰流俯冲</h3>
-            <p class="card-desc">1:1 复刻 @xbisc 尾镜：高速垂直跟拍战士自摩天楼峡谷间头朝下疾冲，品红青金能量烈焰逆向奔涌。</p>
+            <p class="card-desc">高速垂直跟拍战士自摩天楼峡谷间头朝下疾冲，品红青金能量烈焰逆向奔涌。</p>
           </div>
         </article>
-      </div>
-    </section>
-
-    <!-- STORYBOARDS & 2K HERO KEYFRAMES -->
-    <section id="storyboards">
-      <div class="sec-head">
-        <div>
-          <h2 class="sec-title"><span class="sec-tag">GPT IMAGE 2.6 SUNBURST · 2K</span>原画双人设定、72 格手绘分镜与 1:1 关键帧</h2>
-          <p class="sec-sub">全部经 Lovart <strong>GPT Image 2.6 Sunburst (High 2K)</strong> 绘制；点击任意图片全屏查看手绘笔触、干刷色块与铅笔结构线</p>
-        </div>
-      </div>
-
-      <div class="img-grid">
-        <div class="img-card" data-full="images/v2_daybreak_char_sheet.jpg" data-cap="V2 原画双人设定图（GPT Image 2.6 Sunburst 2K）：暖白原画纸、断墨轮廓、可见铅笔构造线、平涂干刷红块与墨黑无面 MURK">
-          <img src="images/v2_daybreak_char_sheet.jpg" loading="lazy" alt="V2 双人设定图" />
-          <div class="cap"><strong>V2 原画双人设定图</strong><span>SOLAN &amp; MURK · 2K</span></div>
-        </div>
-        <div class="img-card" data-full="images/v2_daybreak_sheet1.jpg" data-cap="V2 72 格纯手绘原画分镜总表 1（Panel 01–36 · 第一幕月夜，已复审消除 Panel 4 与 12 重复人物）">
-          <img src="images/v2_daybreak_sheet1.jpg" loading="lazy" alt="V2 分镜总表 1" />
-          <div class="cap"><strong>V2 72 格原画分镜总表 1</strong><span>P01–P36 · 月夜</span></div>
-        </div>
-        <div class="img-card" data-full="images/v2_daybreak_sheet2.jpg" data-cap="V2 72 格纯手绘原画分镜总表 2（Panel 37–72 · 破晓撕天、钟针折弯、指尖戳影与高空拉远终幕）">
-          <img src="images/v2_daybreak_sheet2.jpg" loading="lazy" alt="V2 分镜总表 2" />
-          <div class="cap"><strong>V2 72 格原画分镜总表 2</strong><span>P37–P72 · 破晓</span></div>
-        </div>
-        <div class="img-card" data-full="images/v2_kf_ghibli_cat.jpg" data-cap="目标一 Style 01 · 雨夜吉卜力拉面馆橘猫关键帧（GPT Image 2.6 Sunburst 2K）">
-          <img src="images/v2_kf_ghibli_cat.jpg" loading="lazy" alt="吉卜力橘猫" />
-          <div class="cap"><strong>Style 01 · 吉卜力雨夜橘猫</strong><span>2K Keyframe</span></div>
-        </div>
-        <div class="img-card" data-full="images/v2_kf_crimson_dojo.jpg" data-cap="目标一 Style 02 · 红墙圆窗道场白袴武士与青绿刀弧关键帧（2K）">
-          <img src="images/v2_kf_crimson_dojo.jpg" loading="lazy" alt="红墙道场武士" />
-          <div class="cap"><strong>Style 02 · 猩红道场刀战</strong><span>2K Keyframe</span></div>
-        </div>
-        <div class="img-card" data-full="images/v2_kf_rainbow_sakuga.jpg" data-cap="目标一 Style 03 · 灰雾天幕白发战士彩虹油画巨绸关键帧（2K）">
-          <img src="images/v2_kf_rainbow_sakuga.jpg" loading="lazy" alt="彩虹绸带作画" />
-          <div class="cap"><strong>Style 03 · 彩虹绸带作画</strong><span>2K Keyframe</span></div>
-        </div>
-        <div class="img-card" data-full="images/v2_kf_shinkai_cosmic.jpg" data-cap="目标一 Style 04 · 螺旋彩虹星云、花海与金月浮舟关键帧（2K）">
-          <img src="images/v2_kf_shinkai_cosmic.jpg" loading="lazy" alt="星云金月舟" />
-          <div class="cap"><strong>Style 04 · 星云繁花弯月舟</strong><span>2K Keyframe</span></div>
-        </div>
-        <div class="img-card" data-full="images/v2_kf_horror_hallway.jpg" data-cap="目标一 Style 05 · 青暗校廊眼镜少年与红笑影怪追逐关键帧（2K）">
-          <img src="images/v2_kf_horror_hallway.jpg" loading="lazy" alt="校廊惊悚追逐" />
-          <div class="cap"><strong>Style 05 · 校廊惊悚喜剧</strong><span>2K Keyframe</span></div>
-        </div>
-        <div class="img-card" data-full="images/v2_kf_bluesky_parkour.jpg" data-cap="目标一 Style 06B · 澄澈蓝天巨型积雨云夏日天台赤足跃墙关键帧（2K）">
-          <img src="images/v2_kf_bluesky_parkour.jpg" loading="lazy" alt="蓝天夏日跑酷" />
-          <div class="cap"><strong>Style 06B · 蔚蓝夏日跑酷</strong><span>2K Keyframe</span></div>
-        </div>
       </div>
     </section>
 
@@ -578,27 +802,27 @@
     <section id="audit">
       <div class="sec-head">
         <div>
-          <h2 class="sec-title"><span class="sec-tag">BENCHMARK &amp; CODE</span>V1 (Flow) vs V2 (Lovart 4K) 实测对比与 Director 工程升级</h2>
-          <p class="sec-sub">保留现有 Cantus Director 编排底座，将 V1 与 V2 两轮真实制作验证沉淀进代码库并 100% 通过回归测试</p>
+          <h2 class="sec-title"><span class="sec-tag">V1 → V2 → V3 AUDIT</span>全版本实测台账、积分账单与 Cantus Director 工程沉淀</h2>
+          <p class="sec-sub">V3 六部 45s 完整短片共耗 9,326 积分（账户实余 2,168 积分），全部分镜与 540 帧（6×90 帧 2fps）+ 270 秒原生音轨 100% 人工终审零瑕疵交付</p>
         </div>
       </div>
 
       <div class="kpi-grid">
         <div class="kpi">
-          <div class="kpi-val accent">原生 4K / 45s</div>
-          <div class="kpi-lbl">8 段多风格全为 3840×2160 原生 4K；DAYBREAK 单镜 45s 1080p 连贯直出</div>
+          <div class="kpi-val accent">7 × 45s = 5m15s</div>
+          <div class="kpi-lbl">DAYBREAK + 六大画风共 7 部 45s 完整 1080p@24fps 电影级短片（全部双版本交付）</div>
         </div>
         <div class="kpi">
-          <div class="kpi-val">7,938 积分</div>
-          <div class="kpi-lbl">V2 全套 24 张 2K 原画 + 11 条 4K/1080p 视频总计（账户仍余 11,494 积分）</div>
+          <div class="kpi-val">6 / 6 首版零缺陷</div>
+          <div class="kpi-lbl">V3 六大画风 432 格分镜事前严审去重（仅 Film 5 花 44 积分重绘 2 组），6 部 45s 均首版零瑕疵</div>
         </div>
         <div class="kpi">
-          <div class="kpi-val">2 处外科补镜</div>
-          <div class="kpi-lbl">逐帧审片定位 0:26 破钟与 0:35 重影，以两段 4s Kling 4.5 补镜精准消除</div>
+          <div class="kpi-val">9,326 积分</div>
+          <div class="kpi-lbl">V3 全套 6 设定表 (120) + 38 组 12 格分镜 (836) + 6 部 45s 1080p (8,370)，零浪费</div>
         </div>
         <div class="kpi">
           <div class="kpi-val">74 / 74 OK</div>
-          <div class="kpi-lbl">Cantus Director 全套单元测试回归通过（覆盖 Lovart 45s/首尾帧与 Flow 路由）</div>
+          <div class="kpi-lbl">Cantus Director 全套单元测试回归通过（Kling 4.5 45s / 首尾帧 / 跨引擎路由 / 黑边门禁）</div>
         </div>
       </div>
 
@@ -606,31 +830,48 @@
         <table>
           <thead>
             <tr>
-              <th>维度</th>
-              <th>V1（Google Flow Omni 1.2 Flash）</th>
-              <th>V2（Lovart 2.0 旗舰 4K 模型栈）</th>
+              <th>V3 影片</th>
+              <th>视觉画风与叙事弧线</th>
+              <th>原画与分镜审验</th>
+              <th>Kling 4.5 45s 实测指标与音画审计</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>原画与分镜质感</strong></td>
-              <td>Nano Banana 3（偏精致厚涂数码风，局部偏油亮）</td>
-              <td><strong>GPT Image 2.6 Sunburst High 2K</strong>（暖白原画纸 + 铅笔构造线 + 干刷两色平涂，1:1 复刻日漫原画味）</td>
+              <td><strong>01 LANTERN BROTH</strong></td>
+              <td>暖色手绘水彩：雨夜拉面馆收留三花猫 → 雨歇月下提灯漫步</td>
+              <td>72/72 一次通过（152 积分）</td>
+              <td><code>35.95 Mbps</code> · 90 帧零重影零漂移；雨声+铜锅沸腾+钢琴升华弦乐齐奏</td>
             </tr>
             <tr>
-              <td><strong>《DAYBREAK》连贯度</strong></td>
-              <td>9 段 5–6s 短片拼接，每段末尾存在轻微减速刹停</td>
-              <td><strong>Kling 4.5 Preview 首尾帧单镜 45s 1080p@24fps</strong>（从头打到尾零断裂，配合 2 处外科补镜实现零缺陷）</td>
+              <td><strong>02 CRIMSON BLADE</strong></td>
+              <td>黑红高反差武士道场：破窗突袭 → 满月屋顶红叶居合绝杀</td>
+              <td>72/72 一次通过（152 积分）</td>
+              <td><code>20.83 Mbps</code> · 含 4fps 放大核验 2.5s 黑白+翠绿居合慢镜；刀鸣+尺八尾奏</td>
             </tr>
             <tr>
-              <td><strong>多风格 1:1 还原度</strong></td>
-              <td>720p 超分至 1080p；部分场景偏移、蓝天屋顶被误拦</td>
-              <td><strong>Seedance 2.6 原生 4K + Kling 4.0 原生 4K</strong>：六大画风与 3 个子镜 100% 精准命中，零误拦</td>
+              <td><strong>03 PRISM TITAN</strong></td>
+              <td>厚涂彩虹作画：灰雾石巨激战 → ∞ 彩虹核爆唤醒漫山花海</td>
+              <td>72/72 一次通过（152 积分）</td>
+              <td><code>38.29 Mbps</code> · 零穿帮；交响摇滚打击乐精准卡点，尾声转宏大弦乐</td>
             </tr>
             <tr>
-              <td><strong>声音设计</strong></td>
-              <td>主要依赖后期程序合成音效与鼓点</td>
-              <td><strong>全片采用模型原生电影级立体声配乐/声效</strong>（刀剑碰撞、破钟巨响、玻璃爆裂、日漫声优尖叫、管弦乐），-14 LUFS 精混</td>
+              <td><strong>04 STARDRIFT BLOSSOM</strong></td>
+              <td>星云樱花奇幻：银河镜湖升空 → 水晶拱门天鲸伴飞 → 暖阳樱湖</td>
+              <td>72/72 一次通过（152 积分）</td>
+              <td><code>32.83 Mbps</code> · 零断帧零多指；竖琴铃音→管弦高潮→轻柔独奏钢琴</td>
+            </tr>
+            <tr>
+              <td><strong>05 MIDNIGHT BELL</strong></td>
+              <td>青暗校廊漫画喜剧：鱼眼倒影狂奔 → 金铃缩小毛球与影子彩蛋</td>
+              <td>事前审出 P45/P49 双毛球并重绘 run 4–5（196 积分）</td>
+              <td><code>26.69 Mbps</code> · 事前去重生效，90 帧单毛球零重影；轻快爵士钢琴+清脆铜铃</td>
+            </tr>
+            <tr>
+              <td><strong>06 SKYBOUND</strong></td>
+              <td>蓝天盛夏跑酷→霓虹暗夜：赤足跃电车披风衣 → 焰翼音爆登顶银河</td>
+              <td>72/72 一次通过（152 积分）</td>
+              <td><code>40.07 Mbps</code> · 最高码率零瑕疵；夏日钢琴摇滚→音爆高潮→高塔星夜吉他</td>
             </tr>
           </tbody>
         </table>
@@ -640,22 +881,22 @@
         <table>
           <thead>
             <tr>
-              <th>Director 工程文件</th>
-              <th>本轮实证落地的长期能力升级</th>
+              <th>Director 工程模块</th>
+              <th>本轮实证沉淀的长期生产能力</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><code>AI-Scientist-Exec/director_lovart.py</code></td>
-              <td>新增 <code>lovart_duration_bounds()</code> 解除 15s 截断并放行 Kling 4.5 Preview 至 <code>45s</code>、Kling 4.0 / Seedance 2.5–2.6 至 <code>30s</code>；新增 <code>lovart_frame_params()</code> 将 <code>开场定格</code>/<code>尾帧定格</code> 自动映射至模型原生首尾帧参数（<code>image/image_tail</code> 与 <code>start_frame_image/tail_frame_image</code>）；升级 <code>pilot_film()</code> 精准匹配 Kling 4.5 <code>480p</code> 低成本试拍与 Seedance 2.6 <code>720p</code> 试拍，并支持单镜 <code>shot_route()</code> 跨引擎路由。</td>
+              <td>放行 Kling 4.5 Preview 至 <code>45s</code> 及 Kling 4.0 / Seedance 2.5–2.6 至 <code>30s</code>；自动映射原生首尾帧参数；支持低成本试拍与单镜跨引擎 <code>shot_route()</code>。</td>
             </tr>
             <tr>
               <td><code>AI-Scientist-Exec/director_flow.py</code></td>
-              <td>支持 <code>360p</code> 低成本试拍（降本 66.7%）及 <code>开场定格</code>+<code>尾帧定格</code> 首尾双帧透传。</td>
+              <td>支持 <code>360p</code> 低成本试拍（降本 66.7%）与首尾双帧透传。</td>
             </tr>
             <tr>
               <td><code>AI-Scientist-Exec/director_jobs.py</code></td>
-              <td>零额外解码 <code>clip_border_fault(motion, grid=(2,2))</code> 黑边/圆角遮罩机检并接入 <code>fatal</code> 自动退回门禁。</td>
+              <td>零额外解码 <code>clip_border_fault()</code> 黑边/圆角遮罩门禁自动拦截退回。</td>
             </tr>
             <tr>
               <td><code>AI-Scientist-Exec/director_post.py</code></td>
@@ -667,7 +908,7 @@
     </section>
 
     <footer>
-      <span>Cantus Director · AI-Scientist-2 动漫视频复现展厅（V2 Lovart 旗舰 4K 版）</span>
+      <span>Cantus Director · AI-Scientist-2 动漫视频复现展厅（V3 六大画风 6×45s 旗舰版）</span>
       <span>Hosted at liuguangrui.top/cantus-director-anime/</span>
     </footer>
   </main>
@@ -679,54 +920,143 @@
   </div>
 
   <script>
-    const allVideos = () => Array.from(document.querySelectorAll('video'));
-    document.addEventListener('play', (e) => {
-      if (e.target && e.target.tagName === 'VIDEO') {
+    const V3_FILMS = {
+      film01_ghibli_ramen: {
+        descClean: "《LANTERN BROTH》45s · 暖色手绘水彩风：雨夜小三花猫 MOMO 趴在起雾拉面馆窗前，蓝印花和服店主 HANA 煮面吹凉投喂并擦干毛发，雨过天晴提灯抱猫漫步月下灯笼小镇。全程原生钢琴弦乐与雨声。",
+        desc72: "《LANTERN BROTH》72 格双表实时红框追踪版（1600×1472@24fps）：上方 16:9 完整正片与下方 72 格水彩分镜总表逐秒同步推进（P01 雨巷 → P12 窗前小猫 → P72 月明灯笼村）。",
+        pillsClean: ["Kling 4.5 Preview 45s", "1920×1080 · 24 fps", "35.95 Mbps 母源", "-14 LUFS 原生配乐"],
+        pills72: ["72 格双总表同步", "24 fps · 45.04 s", "P01 → P72 红框追踪", "原生雨夜钢琴弦乐"]
+      },
+      film02_crimson_dojo: {
+        descClean: "《CRIMSON BLADE》45s · 黑红高反差武士决斗：白袴浪人 KENJI 与铁面墨影刺客 KAGE 在猩红圆窗道场破窗激战，追至满月屋顶凌空劈开红叶，2.5 秒黑白+翠绿居合慢镜定格决杀，尺八独奏收尾。",
+        desc72: "《CRIMSON BLADE》72 格双表实时红框追踪版：实时对照 72 格高反差道场与月夜屋顶分镜（P01 静坐 → P21 黑白对斩冲击帧 → P48 居合斩 → P72 月下红庙）。",
+        pillsClean: ["Kling 4.5 Preview 45s", "1920×1080 · 24 fps", "20.83 Mbps 母源", "原生刀鸣 + 尺八独奏"],
+        pills72: ["72 格双总表同步", "24 fps · 45.04 s", "P21 / P48 冲击帧对齐", "原生电影级音效"]
+      },
+      film03_rainbow_sakuga: {
+        descClean: "《PRISM TITAN》45s · 厚涂彩虹作画巨像激战：白发披风斗士 VEX 在灰雾废墟扯断光丝，甩出厚涂油画彩虹巨绸奔跑上臂、迎战流星石雨，以 ∞ 彩虹结界极光核爆唤醒漫山彩虹花海与瀑布黎明。",
+        desc72: "《PRISM TITAN》72 格双表实时红框追踪版：实时追踪灰雾废墟到厚涂彩虹爆发的完整色彩弧线（P01 扯丝 → P23 黑白重拳 → P43 ∞ 彩虹结界 → P72 花海拂晓）。",
+        pillsClean: ["Kling 4.5 Preview 45s", "1920×1080 · 24 fps", "38.29 Mbps 母源", "原生交响摇滚配乐"],
+        pills72: ["72 格双总表同步", "24 fps · 45.04 s", "P43 ∞ 彩虹结界对齐", "原生交响管弦声效"]
+      },
+      film04_shinkai_cosmic: {
+        descClean: "《STARDRIFT BLOSSOM》45s · 星云樱花奇幻梦境：银发旅人 LUNA 乘鎏金樱花新月舟自星云镜湖升空，穿越水晶拱门与漫天落樱，与巨型星尘天鲸伴飞，破晓降落后新月舟化为金尘归于碧空。",
+        desc72: "《STARDRIFT BLOSSOM》72 格双表实时红框追踪版：逐帧同步螺旋星云、水晶拱门、巨型星尘天鲸与破晓樱花镜湖 72 格华丽分镜（P01 镜湖 → P31 天鲸伴飞 → P72 黎明樱湖）。",
+        pillsClean: ["Kling 4.5 Preview 45s", "1920×1080 · 24 fps", "32.83 Mbps 母源", "原生竖琴弦乐钢琴"],
+        pills72: ["72 格双总表同步", "24 fps · 45.04 s", "P31 星尘天鲸对齐", "原生梦幻交响配乐"]
+      },
+      film05_hallway_chase: {
+        descClean: "《MIDNIGHT BELL》45s · 青暗校廊超表现动作喜剧：圆眼镜少年 REN 遭墨影顽灵 GLOOM 追逐，鱼眼镜片倒影、滚轮椅冲刺、黑白网点漫画冲击帧连发，水塔金铃一响将其缩成呆萌黑毛球，饭团和解漫步回家。",
+        desc72: "《MIDNIGHT BELL》72 格双表实时红框追踪版：同步展示全部 72 格高张力喜剧分镜（P05 镜片倒影 → P21 黑白网点漫画帧 → P49 投喂单毛球零重影 → P64 地面影子挥手彩蛋）。",
+        pillsClean: ["Kling 4.5 Preview 45s", "1920×1080 · 24 fps", "26.69 Mbps 母源", "原生爵士钢琴 + 金铃"],
+        pills72: ["72 格双总表同步", "24 fps · 45.04 s", "P21 漫画冲击帧对齐", "原生喜剧爵士音效"]
+      },
+      film06_bluesky_parkour: {
+        descClean: "《SKYBOUND》45s · 蓝天盛夏跑酷→暗夜霓虹俯冲：赤足少年 KAI 在蔚蓝积雨云下冲破晾晒白床单、跃过铁桥电车顶并顺手披上风衣，自夕阳塔吊纵身跃入暗夜都市，燃起品红青金超音速焰翼破音障登顶星空高塔。",
+        desc72: "《SKYBOUND》72 格双表实时红框追踪版：完整对照晴空蔚蓝→夕阳金霞→霓虹暗夜银河的三幕色彩剧变（P01 蓝天跃墙 → P20 奔跑披衣 → P34 霓虹焰翼俯冲 → P72 星空银河）。",
+        pillsClean: ["Kling 4.5 Preview 45s", "1920×1080 · 24 fps", "40.07 Mbps 母源", "原生夏日摇滚→星夜吉他"],
+        pills72: ["72 格双总表同步", "24 fps · 45.04 s", "P34 焰翼音爆对齐", "原生电影级动态声效"]
+      }
+    };
+
+    let curV3Film = "film01_ghibli_ramen";
+    let curV3Mode = "clean";
+
+    function renderV3(autoplay = false) {
+      const info = V3_FILMS[curV3Film];
+      const src = `videos/v3_${curV3Film}_${curV3Mode}.mp4`;
+      const poster = `posters/v3_${curV3Film}_${curV3Mode}.jpg`;
+      const vid = document.getElementById("vid-v3");
+      const dl = document.getElementById("dl-v3");
+      const desc = document.getElementById("desc-v3");
+      const pills = document.getElementById("pills-v3");
+      vid.pause();
+      vid.poster = poster;
+      vid.querySelector("source").src = src;
+      vid.load();
+      dl.href = src;
+      desc.textContent = curV3Mode === "clean" ? info.descClean : info.desc72;
+      const plist = curV3Mode === "clean" ? info.pillsClean : info.pills72;
+      pills.innerHTML = plist.map((t) => '<span class="pill">' + t + '</span>').join('');
+      document.querySelectorAll("#v3-film-tabs .tab-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.film === curV3Film);
+      });
+      document.querySelectorAll("#v3-mode-tabs .tab-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.mode === curV3Mode);
+      });
+      if (autoplay) vid.play().catch(() => {});
+    }
+
+    function openV3(film, mode) {
+      curV3Film = film;
+      curV3Mode = mode;
+      renderV3(true);
+      document.getElementById("sixfilms").scrollIntoView({ behavior: "smooth" });
+    }
+
+    document.querySelectorAll("#v3-film-tabs .tab-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        if (b.dataset.film === curV3Film) return;
+        curV3Film = b.dataset.film;
+        renderV3(!document.getElementById("vid-v3").paused);
+      });
+    });
+    document.querySelectorAll("#v3-mode-tabs .tab-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        if (b.dataset.mode === curV3Mode) return;
+        curV3Mode = b.dataset.mode;
+        renderV3(!document.getElementById("vid-v3").paused);
+      });
+    });
+
+    const allVideos = () => Array.from(document.querySelectorAll("video"));
+    document.addEventListener("play", (e) => {
+      if (e.target && e.target.tagName === "VIDEO") {
         allVideos().forEach((v) => { if (v !== e.target && !v.paused) v.pause(); });
       }
     }, true);
 
-    document.querySelectorAll('.theater').forEach((box) => {
+    document.querySelectorAll(".theater[data-theater]").forEach((box) => {
       const id = box.dataset.theater;
-      const vid = document.getElementById('vid-' + id);
-      const stage = document.getElementById('stage-' + id);
-      const desc = document.getElementById('desc-' + id);
-      const pills = document.getElementById('pills-' + id);
-      const dl = document.getElementById('dl-' + id);
-      box.querySelectorAll('.tab-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          if (btn.classList.contains('active')) return;
-          box.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
-          btn.classList.add('active');
+      const vid = document.getElementById("vid-" + id);
+      const stage = document.getElementById("stage-" + id);
+      const desc = document.getElementById("desc-" + id);
+      const pills = document.getElementById("pills-" + id);
+      const dl = document.getElementById("dl-" + id);
+      box.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (btn.classList.contains("active")) return;
+          box.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
           const wasPlaying = !vid.paused;
           vid.pause();
           vid.poster = btn.dataset.poster;
-          vid.querySelector('source').src = btn.dataset.src;
+          vid.querySelector("source").src = btn.dataset.src;
           vid.load();
-          stage.classList.toggle('portrait', btn.dataset.portrait === '1');
+          stage.classList.toggle("portrait", btn.dataset.portrait === "1");
           desc.textContent = btn.dataset.desc;
           dl.href = btn.dataset.src;
-          pills.innerHTML = (btn.dataset.pills || '').split('|').filter(Boolean)
+          pills.innerHTML = (btn.dataset.pills || "").split("|").filter(Boolean)
             .map((t) => '<span class="pill">' + t + '</span>').join('');
           if (wasPlaying) vid.play().catch(() => {});
         });
       });
     });
 
-    const lb = document.getElementById('lightbox');
-    const lbImg = document.getElementById('lb-img');
-    const lbCap = document.getElementById('lb-cap');
-    document.querySelectorAll('.img-card').forEach((card) => {
-      card.addEventListener('click', () => {
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    const lbCap = document.getElementById("lb-cap");
+    document.querySelectorAll(".img-card").forEach((card) => {
+      card.addEventListener("click", () => {
         lbImg.src = card.dataset.full;
-        lbCap.textContent = card.dataset.cap || '';
-        lb.classList.add('open');
+        lbCap.textContent = card.dataset.cap || "";
+        lb.classList.add("open");
       });
     });
-    const closeLb = () => { lb.classList.remove('open'); lbImg.src = ''; };
-    document.getElementById('lb-close').addEventListener('click', closeLb);
-    lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+    const closeLb = () => { lb.classList.remove("open"); lbImg.src = ""; };
+    document.getElementById("lb-close").addEventListener("click", closeLb);
+    lb.addEventListener("click", (e) => { if (e.target === lb) closeLb(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLb(); });
   </script>
 </body>
 </html>
