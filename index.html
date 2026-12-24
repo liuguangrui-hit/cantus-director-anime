@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cantus Director · 动漫视频复现展厅（DAYBREAK 43s &amp; 多风格 19s 合集）</title>
+  <style>
+    :root {
+      --bg: #080a0f;
+      --bg-elev: #111520;
+      --bg-card: #151a27;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.18);
+      --text: #f3f5fa;
+      --muted: #9aa4ba;
+      --accent: #f05642;
+      --accent-soft: rgba(240, 86, 66, 0.16);
+      --gold: #f5bc58;
+      --cyan: #57c7e8;
+      --radius: 14px;
+      --maxw: 1220px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(1200px 600px at 15% -10%, rgba(240, 86, 66, 0.14), transparent 60%),
+        radial-gradient(900px 520px at 85% 5%, rgba(87, 199, 232, 0.10), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Sticky Top Nav */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(8, 10, 15, 0.84);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: var(--maxw); margin: 0 auto;
+      padding: 12px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 700; font-size: 16px; letter-spacing: 0.02em; color: #fff;
+    }
+    .brand-dot {
+      width: 10px; height: 10px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--gold));
+      box-shadow: 0 0 12px rgba(240, 86, 66, 0.75);
+    }
+    .nav { display: flex; gap: 6px; flex-wrap: wrap; }
+    .nav a {
+      color: var(--muted); font-size: 13.5px; font-weight: 500;
+      padding: 6px 12px; border-radius: 999px;
+      border: 1px solid transparent; transition: all 0.18s;
+    }
+    .nav a:hover { color: #fff; background: rgba(255,255,255,0.06); border-color: var(--border); text-decoration: none; }
+
+    /* Layout Container */
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 32px 20px 80px; }
+
+    /* Hero Header */
+    .hero { margin-bottom: 36px; }
+    .kicker {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--gold); background: rgba(245, 188, 88, 0.12);
+      border: 1px solid rgba(245, 188, 88, 0.28);
+      padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px; font-size: clamp(26px, 4vw, 40px); line-height: 1.2;
+      font-weight: 800; letter-spacing: -0.01em;
+    }
+    .hero-desc { margin: 0; color: var(--muted); font-size: 15.5px; max-width: 820px; }
+
+    /* Section Headings */
+    section { margin-top: 52px; scroll-margin-top: 76px; }
+    .sec-head {
+      display: flex; align-items: flex-end; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap; margin-bottom: 18px;
+    }
+    .sec-title { margin: 0; font-size: 22px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .sec-tag {
+      font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 6px;
+      background: var(--accent-soft); color: #ff8676; border: 1px solid rgba(240, 86, 66, 0.35);
+    }
+    .sec-sub { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+
+    /* Cinema Switcher Card */
+    .theater {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .theater-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap;
+      padding: 14px 18px;
+      background: rgba(255, 255, 255, 0.025);
+      border-bottom: 1px solid var(--border);
+    }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab-btn {
+      appearance: none; cursor: pointer;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 13.5px; font-weight: 600; font-family: inherit;
+      transition: all 0.16s ease;
+    }
+    .tab-btn:hover { color: #fff; border-color: var(--border-strong); }
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--accent), #d63d2d);
+      color: #fff; border-color: transparent;
+      box-shadow: 0 6px 18px rgba(240, 86, 66, 0.35);
+    }
+    .stage {
+      background: #030407;
+      display: flex; align-items: center; justify-content: center;
+      padding: 14px;
+      min-height: 320px;
+    }
+    .stage video {
+      width: 100%;
+      max-height: 76vh;
+      border-radius: 10px;
+      background: #000;
+      display: block;
+      outline: none;
+    }
+    .stage.portrait video {
+      width: auto;
+      max-width: 100%;
+      max-height: 78vh;
+    }
+    .theater-foot {
+      padding: 14px 18px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px; color: var(--muted);
+    }
+    .meta-pills { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .pill {
+      font-size: 12px; padding: 3px 10px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border); color: #dce3f2;
+      font-variant-numeric: tabular-nums;
+    }
+    .dl-btn {
+      font-size: 13px; font-weight: 600; color: #fff;
+      padding: 6px 13px; border-radius: 8px;
+      background: rgba(255, 255, 255, 0.07); border: 1px solid var(--border-strong);
+      transition: background 0.15s;
+    }
+    .dl-btn:hover { background: rgba(255, 255, 255, 0.14); text-decoration: none; }
+
+    /* Demo Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 980px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex; flex-direction: column;
+      transition: border-color 0.18s, transform 0.18s;
+    }
+    .card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .card video {
+      width: 100%; aspect-ratio: 16 / 9; background: #000; display: block;
+    }
+    .card-body { padding: 13px 15px 15px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .card-badge {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+      padding: 2px 8px; border-radius: 6px;
+      background: rgba(87, 199, 232, 0.14); color: var(--cyan);
+    }
+    .card-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; color: #fff; }
+    .card-desc { margin: 0; font-size: 12.8px; color: var(--muted); }
+
+    /* Storyboard Gallery */
+    .img-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .img-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden; cursor: zoom-in;
+      transition: border-color 0.18s, transform 0.18s;
+    }
+    .img-card:hover { border-color: var(--gold); transform: translateY(-2px); }
+    .img-card img { width: 100%; height: 220px; object-fit: cover; display: block; background: #0a0c12; }
+    .img-card .cap { padding: 11px 14px; font-size: 13px; color: #dbe2f0; display: flex; justify-content: space-between; gap: 8px; }
+    .img-card .cap span { color: var(--muted); font-size: 12px; }
+
+    /* KPI & Upgrade Table */
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px;
+    }
+    @media (max-width: 820px) { .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .kpi {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px 18px;
+    }
+    .kpi-val { font-size: 24px; font-weight: 800; color: #fff; font-variant-numeric: tabular-nums; }
+    .kpi-val.accent { color: var(--gold); }
+    .kpi-lbl { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+
+    .table-wrap {
+      background: var(--bg-elev); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; background: rgba(255,255,255,0.025); white-space: nowrap; }
+    tr:last-child td { border-bottom: none; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px; background: rgba(255,255,255,0.07);
+      padding: 2px 6px; border-radius: 5px; color: #ffd485;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(4, 6, 10, 0.92); backdrop-filter: blur(8px);
+      display: none; align-items: center; justify-content: center; flex-direction: column;
+      padding: 24px; gap: 12px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 96vw; max-height: 84vh; border-radius: 10px; box-shadow: 0 20px 60px #000; }
+    .lightbox-cap { color: #e2e8f5; font-size: 14px; text-align: center; }
+    .lightbox-close {
+      position: fixed; top: 18px; right: 22px; cursor: pointer;
+      background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 999px; width: 40px; height: 40px; font-size: 20px; line-height: 1;
+    }
+
+    footer {
+      margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><span class="brand-dot"></span>Cantus Director · 动漫视频复现展厅</div>
+      <nav class="nav">
+        <a href="#daybreak">目标二《DAYBREAK》43s</a>
+        <a href="#multistyle">目标一 19s 多风格合集</a>
+        <a href="#demos">9 条独立风格样片</a>
+        <a href="#storyboards">分镜与 2K 关键帧</a>
+        <a href="#audit">审计与工程升级</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div class="kicker">2026-12-24 · 分镜先行 × 首尾双帧锁 × 1080p 动漫超分实测</div>
+      <h1>Cantus Director 动漫复现成片与原片对照</h1>
+      <p class="hero-desc">
+        在现有 Cantus Director 产品线基础上，完整复现 X 平台两条标杆动漫参考视频：
+        <strong>43 秒电影级打斗《DAYBREAK》（72 格彩色分镜先行）</strong>与<strong>19 秒六大画风动漫案例集</strong>。
+        下方播放器支持一键切换成片、72 格实时高亮追踪版及<strong>原片左右并排对照版</strong>（播放任一视频会自动暂停其余视频）。
+      </p>
+    </div>
+
+    <!-- TARGET 2: DAYBREAK 43s -->
+    <section id="daybreak">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="sec-tag">TARGET 02</span>《DAYBREAK》43 秒电影级动漫打斗</h2>
+          <p class="sec-sub">对标 Dogukan 72 格分镜教程 · 蓝绿月夜→金青破晓双幕光影 · 9 镜首尾帧双锁 · 4 处独立 2K 黑白+红冲击帧与衰减微震</p>
+        </div>
+      </div>
+
+      <div class="theater" data-theater="t2">
+        <div class="theater-bar">
+          <div class="tabs">
+            <button class="tab-btn active" data-src="videos/target2_clean.mp4" data-poster="posters/target2_clean.jpg" data-portrait="0"
+              data-desc="纯净全屏 16:9 电影正片（Real-ESRGAN animevideo-v3 超分至 1080p@24fps，无台词动作音效+战鼓终混 -13.91 LUFS）。"
+              data-pills="1920×1080|24 fps|43.00 s|-13.91 LUFS">纯净 1080p 全屏版</button>
+            <button class="tab-btn" data-src="videos/target2_72panel.mp4" data-poster="posters/target2_72panel.jpg" data-portrait="0"
+              data-desc="上 16:9 动画正片 + 下方自有 72 格彩色漫画分镜实时高亮追踪（PANEL 01/72 → 72/72，逐帧同步红白焦点框）。"
+              data-pills="1600×1472 Web|24 fps|43.00 s|72 格实时高亮">72 格分镜实时追踪版</button>
+            <button class="tab-btn" data-src="videos/target2_sbs.mp4" data-poster="posters/target2_sbs.jpg" data-portrait="0"
+              data-desc="逐秒并排审计：左侧为 Dogukan 原帖 42.9s 原片，右侧为 Cantus Director 复现成片（音轨为复现版终混）。"
+              data-pills="左原片 / 右复现|24 fps|42.92 s|实时对照">原片并排对照版</button>
+          </div>
+          <a class="dl-btn" id="dl-t2" href="videos/target2_clean.mp4" download>下载当前视频</a>
+        </div>
+        <div class="stage" id="stage-t2">
+          <video id="vid-t2" controls playsinline preload="metadata" poster="posters/target2_clean.jpg">
+            <source src="videos/target2_clean.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="theater-foot">
+          <span id="desc-t2">纯净全屏 16:9 电影正片（Real-ESRGAN animevideo-v3 超分至 1080p@24fps，无台词动作音效+战鼓终混 -13.91 LUFS）。</span>
+          <div class="meta-pills" id="pills-t2">
+            <span class="pill">1920×1080</span>
+            <span class="pill">24 fps</span>
+            <span class="pill">43.00 s</span>
+            <span class="pill">-13.91 LUFS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TARGET 1: 19s MULTI-STYLE REEL -->
+    <section id="multistyle">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="sec-tag">TARGET 01</span>19 秒六大画风动漫案例合集</h2>
+          <p class="sec-sub">对标 m4lkxx 19 秒展示视频 · 92 BPM 原创 Lo-Fi 电钢鼓点 + 各风格原生音效融合 · 四联开场→六大风格卡点展示→六格实时片墙</p>
+        </div>
+      </div>
+
+      <div class="theater" data-theater="t1">
+        <div class="theater-bar">
+          <div class="tabs">
+            <button class="tab-btn active" data-src="videos/target1_showcase.mp4" data-poster="posters/target1_showcase.jpg" data-portrait="1"
+              data-desc="1080×1350 竖屏工作室展示合集（完全对标原片版式与 92 BPM 节拍，含黑白漫画→彩色动画实时对照）。"
+              data-pills="1080×1350|30 fps|19.00 s|-14.74 LUFS">19s 竖屏展示合集（对标原片）</button>
+            <button class="tab-btn" data-src="videos/target1_clean.mp4" data-poster="posters/target1_clean.jpg" data-portrait="0"
+              data-desc="纯净无 UI 横屏 1080p 合集，全画幅流畅连切六大动漫视觉风格。"
+              data-pills="1920×1080|30 fps|19.00 s|-14.68 LUFS">19s 纯净横屏 1080p 版</button>
+            <button class="tab-btn" data-src="videos/target1_sbs.mp4" data-poster="posters/target1_sbs.jpg" data-portrait="0"
+              data-desc="逐秒并排审计：左侧为 m4lkxx 19 秒原片，右侧为 Cantus Director 复现竖屏合集。"
+              data-pills="左原片 / 右复现|30 fps|19.00 s|实时对照">原片并排对照版</button>
+          </div>
+          <a class="dl-btn" id="dl-t1" href="videos/target1_showcase.mp4" download>下载当前视频</a>
+        </div>
+        <div class="stage portrait" id="stage-t1">
+          <video id="vid-t1" controls playsinline preload="metadata" poster="posters/target1_showcase.jpg">
+            <source src="videos/target1_showcase.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="theater-foot">
+          <span id="desc-t1">1080×1350 竖屏工作室展示合集（完全对标原片版式与 92 BPM 节拍，含黑白漫画→彩色动画实时对照）。</span>
+          <div class="meta-pills" id="pills-t1">
+            <span class="pill">1080×1350</span>
+            <span class="pill">30 fps</span>
+            <span class="pill">19.00 s</span>
+            <span class="pill">-14.74 LUFS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 INDEPENDENT PLAYABLE STYLE DEMOS -->
+    <section id="demos">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="sec-tag">9 DEMOS</span>目标一 · 9 条独立可播放风格样片</h2>
+          <p class="sec-sub">每条均先出 2K 漫画分镜/关键帧 → 360p 试拍审片 → 720p 正片 → Real-ESRGAN animevideo-v3 超分与独立响度母带（网页版 720p faststart 流畅直播）</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/demo_01_split.jpg">
+            <source src="videos/demo_01_split.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge">STYLE 01 · 分屏对照</span><span class="pill">8.0s</span></div>
+            <h3 class="card-title">黑白漫画三联 ↔ 暖色吉卜力动画</h3>
+            <p class="card-desc">左侧 2K 黑白网点漫画分镜，右侧同步演绎雨夜拉面巷 + 金汤浇碗手绘动画。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/demo_01a_ghibli.jpg">
+            <source src="videos/demo_01a_ghibli.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge">STYLE 01A · 暖色手绘</span><span class="pill">8.1s</span></div>
+            <h3 class="card-title">吉卜力雨夜拉面巷与橘猫</h3>
+            <p class="card-desc">斜雨涟漪、微晃暖橙灯笼、转头眯眼微笑的蓬松橘猫与雨夜风铃声。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/demo_01b_ramen.jpg">
+            <source src="videos/demo_01b_ramen.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge">STYLE 01B · 美食作画</span><span class="pill">8.1s</span></div>
+            <h3 class="card-title">暖木厨房金色高汤浇碗</h3>
+            <p class="card-desc">流畅倾倒热汤、升腾蒸汽、自然放下木勺并微笑推碗，零手部畸变。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/demo_02_split.jpg">
+            <source src="videos/demo_02_split.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge">STYLE 02 · 分屏对照</span><span class="pill">8.0s</span></div>
+            <h3 class="card-title">水墨漫画 ↔ 黑红武士高反差对斩</h3>
+            <p class="card-desc">左侧粗墨线漫画原稿，右侧同步高燃猩红血月武士拔刀交锋。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/demo_02_samurai.jpg">
+            <source src="videos/demo_02_samurai.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge">STYLE 02 · 黑红高反差</span><span class="pill">8.1s</span></div>
+            <h3 class="card-title">血月水墨武士高速刀战（纯净版）</h3>
+            <p class="card-desc">混沌武士风格碧绿刀弧、泼墨爆裂、竹叶疾掠与清脆振刀收鞘音效。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/demo_03_sakuga.jpg">
+            <source src="videos/demo_03_sakuga.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge">STYLE 03 · 高动态 SAKUGA</span><span class="pill">8.1s</span></div>
+            <h3 class="card-title">360° 霓虹焰轨作画轰地</h3>
+            <p class="card-desc">Trigger/MAPPA 风格青紫炽橙火焰漩涡、废墟砸地冲击波与碎石掠镜。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/demo_04_shinkai.jpg">
+            <source src="videos/demo_04_shinkai.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge">STYLE 04 · 彩色奇幻</span><span class="pill">8.1s</span></div>
+            <h3 class="card-title">新海诚式极光星海与弯月花瓣舟</h3>
+            <p class="card-desc">彩虹极光帷幕、镜湖水波倒影、螺旋升腾的金色发光花瓣与空灵风铃。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/demo_05_bluesky.jpg">
+            <source src="videos/demo_05_bluesky.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge">STYLE 05 · 蓝天手绘</span><span class="pill">6.5s</span></div>
+            <h3 class="card-title">澄澈蓝天积雨云海滨冒险</h3>
+            <p class="card-desc">蔚蓝晴空、手绘巨型积雨云、碧草白花海风与翱翔海鸥鸣叫。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="posters/demo_06_bw_manga.jpg">
+            <source src="videos/demo_06_bw_manga.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="card-top"><span class="card-badge">STYLE 06 · 黑白漫画冲击</span><span class="pill">8.1s</span></div>
+            <h3 class="card-title">鱼眼广角漫画重拳与琥珀雷击</h3>
+            <p class="card-desc">纯黑白 G 笔线稿与网点，重拳击穿镜头炸裂琥珀雷电与烟尘喘息。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STORYBOARDS & 2K HERO KEYFRAMES -->
+    <section id="storyboards">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="sec-tag">STORYBOARD FIRST</span>冻结设定图、72 格漫画分镜与 2K 首尾关键帧</h2>
+          <p class="sec-sub">点击任意图片放大查看高清细节（全部经 Google Flow Nano Banana 3 生成，Ultra 套餐 0 点数）</p>
+        </div>
+      </div>
+
+      <div class="img-grid">
+        <div class="img-card" data-full="images/char_sheet.jpg" data-cap="目标二双人同地平线比例设定图（SOLAN 红白块 vs MURK 墨黑液态披风）">
+          <img src="images/char_sheet.jpg" loading="lazy" alt="双人设定图" />
+          <div class="cap"><strong>双人同框设定图</strong><span>SOLAN &amp; MURK</span></div>
+        </div>
+        <div class="img-card" data-full="images/sheet1_p01_36.jpg" data-cap="目标二 72 格彩色漫画分镜 · 总表 1（Panel 01–36 · 第一幕月夜）">
+          <img src="images/sheet1_p01_36.jpg" loading="lazy" alt="分镜总表 1" />
+          <div class="cap"><strong>72 格分镜总表 1</strong><span>P01–P36 · 月夜</span></div>
+        </div>
+        <div class="img-card" data-full="images/sheet2_p37_72.jpg" data-cap="目标二 72 格彩色漫画分镜 · 总表 2（Panel 37–72 · 第二幕破晓）">
+          <img src="images/sheet2_p37_72.jpg" loading="lazy" alt="分镜总表 2" />
+          <div class="cap"><strong>72 格分镜总表 2</strong><span>P37–P72 · 破晓</span></div>
+        </div>
+        <div class="img-card" data-full="images/act1_hero_kfs.jpg" data-cap="第一幕 10 张 2K 首尾英雄关键帧（kf_f1_start 至 kf_f5_end，10/10 角色与月夜色温锁死）">
+          <img src="images/act1_hero_kfs.jpg" loading="lazy" alt="第一幕首尾关键帧" />
+          <div class="cap"><strong>第一幕 10 张首尾关键帧</strong><span>F1–F5 · 2K</span></div>
+        </div>
+        <div class="img-card" data-full="images/act2_impacts.jpg" data-cap="第二幕 8 张 2K 首尾关键帧 + 4 张独立 2K 黑白+红冲击帧（imp_1 至 imp_4）">
+          <img src="images/act2_impacts.jpg" loading="lazy" alt="第二幕关键帧与冲击帧" />
+          <div class="cap"><strong>第二幕关键帧 + 4 冲击帧</strong><span>F6–F9 + IMP 1–4</span></div>
+        </div>
+        <div class="img-card" data-full="images/s1_manga_trip.jpg" data-cap="目标一 Style 01 黑白漫画三联分镜原稿（对应雨夜拉面店、橘猫与浇汤动效）">
+          <img src="images/s1_manga_trip.jpg" loading="lazy" alt="目标一漫画三联分镜" />
+          <div class="cap"><strong>目标一 · 黑白漫画三联分镜</strong><span>Style 01 原稿</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUDIT & DIRECTOR UPGRADES -->
+    <section id="audit">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span class="sec-tag">EVIDENCE</span>实测成本、审计结论与 Cantus Director 工程升级</h2>
+          <p class="sec-sub">保留现有 Cantus Director 产品结构与 Agent 编排底座，所有工程改动均由本轮实拍直接验证并 100% 通过单元测试回归</p>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-val accent">528 点数</div>
+          <div class="kpi-lbl">两部成片 + 9 样片总计（占账号额度 3.9%，38 张 2K 图 0 点数）</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">9 / 9 锁死</div>
+          <div class="kpi-lbl">目标二首尾双帧锁首轮通过率，全片 43 秒零服装/胸标漂移</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">-13.91 LUFS</div>
+          <div class="kpi-lbl">《DAYBREAK》实测响度（距原片 -13.85 LUFS 仅差 0.06）</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">73 / 73 OK</div>
+          <div class="kpi-lbl">Cantus Director 全套单元测试回归通过（含 6 项新增测试）</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>模块文件</th>
+              <th>实证落地升级</th>
+              <th>解决的历史痛点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>director_flow.py</code></td>
+              <td><code>plan(..., draft=True)</code> 支持 Flow 360p 试拍（8 点/镜，降本 66.7%）；<code>body_of()</code> 自动识别 <code>开场定格</code>+<code>尾帧定格</code> 并透传 <code>mode="animate"</code> 首尾帧索引。</td>
+              <td>单镜首尾动作漂移、直接高价试错浪费额度。</td>
+            </tr>
+            <tr>
+              <td><code>director_lovart.py</code></td>
+              <td>新增 <code>END_STILL = '尾帧定格'</code> 与 <code>shot_route()</code> 单镜级引擎/模型/试拍覆写；补齐 <code>pilot_film()</code> Flow 360p 试拍路由。</td>
+              <td>全片强绑单一视频模型、Flow 试拍无法降分辨率。</td>
+            </tr>
+            <tr>
+              <td><code>director_jobs.py</code></td>
+              <td>新增 <code>clip_border_fault(motion, grid=(2,2))</code> 零额外解码黑边遮幅条/黑色圆角遮罩机检并接入 <code>review_result</code> 强制 <code>fatal</code>。</td>
+              <td>历史实测漏检黑边与圆角遮罩片段混入成片。</td>
+            </tr>
+            <tr>
+              <td><code>director_post.py</code></td>
+              <td>新增 <code>GRADES['anime_cel']</code>、<code>beat_grid()</code> 节拍切点、<code>impact_filter()</code> 冲击闪帧+微震滤镜与 <code>anime_upscale_cmd()</code> GPU 超分调度。</td>
+              <td>后期缺乏 2D 动漫打击感、音乐卡点与线稿超分增强。</td>
+            </tr>
+            <tr>
+              <td><code>playbooks/anime_storyboard_first_playbook.md</code></td>
+              <td>沉淀 6 步闭环 2D 动漫制作手册与完整可复现 ROG 超分/剪辑/72 格追踪脚本。</td>
+              <td>经验未制度化沉淀，后续 Agent 易重复踩坑。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <span>Cantus Director · AI-Scientist-2 视频复现与产品线优化展厅</span>
+      <span>Hosted at liuguangrui.top/cantus-director-anime/</span>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lb-close" aria-label="关闭">&times;</button>
+    <img id="lb-img" src="" alt="" />
+    <div class="lightbox-cap" id="lb-cap"></div>
+  </div>
+
+  <script>
+    // Auto-pause other videos whenever one starts playing
+    const allVideos = () => Array.from(document.querySelectorAll('video'));
+    document.addEventListener('play', (e) => {
+      if (e.target && e.target.tagName === 'VIDEO') {
+        allVideos().forEach((v) => { if (v !== e.target && !v.paused) v.pause(); });
+      }
+    }, true);
+
+    // Theater edition switcher
+    document.querySelectorAll('.theater').forEach((box) => {
+      const id = box.dataset.theater;
+      const vid = document.getElementById('vid-' + id);
+      const stage = document.getElementById('stage-' + id);
+      const desc = document.getElementById('desc-' + id);
+      const pills = document.getElementById('pills-' + id);
+      const dl = document.getElementById('dl-' + id);
+      box.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (btn.classList.contains('active')) return;
+          box.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const wasPlaying = !vid.paused;
+          vid.pause();
+          vid.poster = btn.dataset.poster;
+          vid.querySelector('source').src = btn.dataset.src;
+          vid.load();
+          stage.classList.toggle('portrait', btn.dataset.portrait === '1');
+          desc.textContent = btn.dataset.desc;
+          dl.href = btn.dataset.src;
+          pills.innerHTML = (btn.dataset.pills || '').split('|').filter(Boolean)
+            .map((t) => '<span class="pill">' + t + '</span>').join('');
+          if (wasPlaying) vid.play().catch(() => {});
+        });
+      });
+    });
+
+    // Lightbox for storyboards & 2K keyframes
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbCap = document.getElementById('lb-cap');
+    document.querySelectorAll('.img-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        lbImg.src = card.dataset.full;
+        lbCap.textContent = card.dataset.cap || '';
+        lb.classList.add('open');
+      });
+    });
+    const closeLb = () => { lb.classList.remove('open'); lbImg.src = ''; };
+    document.getElementById('lb-close').addEventListener('click', closeLb);
+    lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+  </script>
+</body>
+</html>
